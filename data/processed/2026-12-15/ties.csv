@@ -1,0 +1,981 @@
+tie_type,chamber_scope,member_a,member_b,evidence,bill_1,bill_2,people_on_bill
+Joint authors,Senate,A1110,A1315,SB101,SB101,,5
+Joint authors,Senate,A1110,A1365,SB101,SB101,,5
+Joint authors,Senate,A1110,A1335,SB101,SB101,,5
+Joint authors,Senate,A1110,A1390,SB101,SB101,,5
+Joint authors,Senate,A1315,A1365,SB101,SB101,,5
+Joint authors,Senate,A1315,A1335,SB101,SB101,,5
+Joint authors,Senate,A1315,A1390,SB101,SB101,,5
+Joint authors,Senate,A1335,A1365,SB101,SB101,,5
+Joint authors,Senate,A1365,A1390,SB101,SB101,,5
+Joint authors,Senate,A1335,A1390,SB101,SB101,,5
+Joint authors,Senate,A1110,A1315,SB102,SB102,,5
+Joint authors,Senate,A1110,A1365,SB102,SB102,,5
+Joint authors,Senate,A1110,A1335,SB102,SB102,,5
+Joint authors,Senate,A1110,A1390,SB102,SB102,,5
+Joint authors,Senate,A1315,A1365,SB102,SB102,,5
+Joint authors,Senate,A1315,A1335,SB102,SB102,,5
+Joint authors,Senate,A1315,A1390,SB102,SB102,,5
+Joint authors,Senate,A1335,A1365,SB102,SB102,,5
+Joint authors,Senate,A1365,A1390,SB102,SB102,,5
+Joint authors,Senate,A1335,A1390,SB102,SB102,,5
+Joint authors,Senate,A1110,A1315,SB103,SB103,,5
+Joint authors,Senate,A1110,A1365,SB103,SB103,,5
+Joint authors,Senate,A1110,A1335,SB103,SB103,,5
+Joint authors,Senate,A1110,A1390,SB103,SB103,,5
+Joint authors,Senate,A1315,A1365,SB103,SB103,,5
+Joint authors,Senate,A1315,A1335,SB103,SB103,,5
+Joint authors,Senate,A1315,A1390,SB103,SB103,,5
+Joint authors,Senate,A1335,A1365,SB103,SB103,,5
+Joint authors,Senate,A1365,A1390,SB103,SB103,,5
+Joint authors,Senate,A1335,A1390,SB103,SB103,,5
+Joint authors,Senate,A1110,A1315,SB104,SB104,,5
+Joint authors,Senate,A1110,A1365,SB104,SB104,,5
+Joint authors,Senate,A1110,A1335,SB104,SB104,,5
+Joint authors,Senate,A1110,A1390,SB104,SB104,,5
+Joint authors,Senate,A1315,A1365,SB104,SB104,,5
+Joint authors,Senate,A1315,A1335,SB104,SB104,,5
+Joint authors,Senate,A1315,A1390,SB104,SB104,,5
+Joint authors,Senate,A1335,A1365,SB104,SB104,,5
+Joint authors,Senate,A1365,A1390,SB104,SB104,,5
+Joint authors,Senate,A1335,A1390,SB104,SB104,,5
+Joint authors,Senate,A1110,A1335,SB113,SB113,,2
+Joint authors,Senate,A1110,A1365,SB118,SB118,,3
+Joint authors,Senate,A1110,A1335,SB118,SB118,,3
+Joint authors,Senate,A1335,A1365,SB118,SB118,,3
+Joint authors,Senate,A1110,A1315,SB140,SB140,,5
+Joint authors,Senate,A1110,A1365,SB140,SB140,,5
+Joint authors,Senate,A1110,A1335,SB140,SB140,,5
+Joint authors,Senate,A1110,A1390,SB140,SB140,,5
+Joint authors,Senate,A1315,A1365,SB140,SB140,,5
+Joint authors,Senate,A1315,A1335,SB140,SB140,,5
+Joint authors,Senate,A1315,A1390,SB140,SB140,,5
+Joint authors,Senate,A1335,A1365,SB140,SB140,,5
+Joint authors,Senate,A1365,A1390,SB140,SB140,,5
+Joint authors,Senate,A1335,A1390,SB140,SB140,,5
+Joint authors,Senate,A1110,A1390,SB147,SB147,,2
+Joint authors,Senate,A1050,A1380,SB162,SB162,,2
+Joint authors,Senate,A1050,A1285,SB187,SB187,,2
+Joint authors,Senate,A1050,A1380,SB188,SB188,,2
+Joint authors,Senate,A1050,A1380,SB193,SB193,,2
+Joint authors,Senate,A1315,A1365,SB229,SB229,,5
+Joint authors,Senate,A1315,A1335,SB229,SB229,,5
+Joint authors,Senate,A1110,A1315,SB229,SB229,,5
+Joint authors,Senate,A1315,A1390,SB229,SB229,,5
+Joint authors,Senate,A1335,A1365,SB229,SB229,,5
+Joint authors,Senate,A1110,A1365,SB229,SB229,,5
+Joint authors,Senate,A1365,A1390,SB229,SB229,,5
+Joint authors,Senate,A1110,A1335,SB229,SB229,,5
+Joint authors,Senate,A1335,A1390,SB229,SB229,,5
+Joint authors,Senate,A1110,A1390,SB229,SB229,,5
+Joint authors,Senate,A1315,A1365,SB230,SB230,,5
+Joint authors,Senate,A1315,A1335,SB230,SB230,,5
+Joint authors,Senate,A1110,A1315,SB230,SB230,,5
+Joint authors,Senate,A1315,A1390,SB230,SB230,,5
+Joint authors,Senate,A1335,A1365,SB230,SB230,,5
+Joint authors,Senate,A1110,A1365,SB230,SB230,,5
+Joint authors,Senate,A1365,A1390,SB230,SB230,,5
+Joint authors,Senate,A1110,A1335,SB230,SB230,,5
+Joint authors,Senate,A1335,A1390,SB230,SB230,,5
+Joint authors,Senate,A1110,A1390,SB230,SB230,,5
+Joint authors,Senate,A1315,A1365,SB231,SB231,,4
+Joint authors,Senate,A1315,A1335,SB231,SB231,,4
+Joint authors,Senate,A1110,A1315,SB231,SB231,,4
+Joint authors,Senate,A1335,A1365,SB231,SB231,,4
+Joint authors,Senate,A1110,A1365,SB231,SB231,,4
+Joint authors,Senate,A1110,A1335,SB231,SB231,,4
+Joint authors,Senate,A1315,A1335,SB232,SB232,,4
+Joint authors,Senate,A1110,A1315,SB232,SB232,,4
+Joint authors,Senate,A1315,A1390,SB232,SB232,,4
+Joint authors,Senate,A1110,A1335,SB232,SB232,,4
+Joint authors,Senate,A1335,A1390,SB232,SB232,,4
+Joint authors,Senate,A1110,A1390,SB232,SB232,,4
+Joint authors,Senate,A1315,A1365,SB233,SB233,,5
+Joint authors,Senate,A1315,A1335,SB233,SB233,,5
+Joint authors,Senate,A1110,A1315,SB233,SB233,,5
+Joint authors,Senate,A1315,A1390,SB233,SB233,,5
+Joint authors,Senate,A1335,A1365,SB233,SB233,,5
+Joint authors,Senate,A1110,A1365,SB233,SB233,,5
+Joint authors,Senate,A1365,A1390,SB233,SB233,,5
+Joint authors,Senate,A1110,A1335,SB233,SB233,,5
+Joint authors,Senate,A1335,A1390,SB233,SB233,,5
+Joint authors,Senate,A1110,A1390,SB233,SB233,,5
+Joint authors,Senate,A1315,A1365,SB234,SB234,,5
+Joint authors,Senate,A1315,A1335,SB234,SB234,,5
+Joint authors,Senate,A1110,A1315,SB234,SB234,,5
+Joint authors,Senate,A1315,A1390,SB234,SB234,,5
+Joint authors,Senate,A1335,A1365,SB234,SB234,,5
+Joint authors,Senate,A1110,A1365,SB234,SB234,,5
+Joint authors,Senate,A1365,A1390,SB234,SB234,,5
+Joint authors,Senate,A1110,A1335,SB234,SB234,,5
+Joint authors,Senate,A1335,A1390,SB234,SB234,,5
+Joint authors,Senate,A1110,A1390,SB234,SB234,,5
+Joint authors,Senate,A1315,A1365,SB238,SB238,,4
+Joint authors,Senate,A1335,A1365,SB238,SB238,,4
+Joint authors,Senate,A1365,A1390,SB238,SB238,,4
+Joint authors,Senate,A1315,A1335,SB238,SB238,,4
+Joint authors,Senate,A1315,A1390,SB238,SB238,,4
+Joint authors,Senate,A1335,A1390,SB238,SB238,,4
+Joint authors,Senate,A1335,A1365,SB239,SB239,,4
+Joint authors,Senate,A1110,A1365,SB239,SB239,,4
+Joint authors,Senate,A1365,A1390,SB239,SB239,,4
+Joint authors,Senate,A1110,A1335,SB239,SB239,,4
+Joint authors,Senate,A1335,A1390,SB239,SB239,,4
+Joint authors,Senate,A1110,A1390,SB239,SB239,,4
+Joint authors,Senate,A1330,A1365,SB240,SB240,,5
+Joint authors,Senate,A1335,A1365,SB240,SB240,,5
+Joint authors,Senate,A1110,A1365,SB240,SB240,,5
+Joint authors,Senate,A1365,A1390,SB240,SB240,,5
+Joint authors,Senate,A1330,A1335,SB240,SB240,,5
+Joint authors,Senate,A1110,A1330,SB240,SB240,,5
+Joint authors,Senate,A1330,A1390,SB240,SB240,,5
+Joint authors,Senate,A1110,A1335,SB240,SB240,,5
+Joint authors,Senate,A1335,A1390,SB240,SB240,,5
+Joint authors,Senate,A1110,A1390,SB240,SB240,,5
+Joint authors,Senate,A1315,A1365,SB241,SB241,,4
+Joint authors,Senate,A1335,A1365,SB241,SB241,,4
+Joint authors,Senate,A1365,A1390,SB241,SB241,,4
+Joint authors,Senate,A1315,A1335,SB241,SB241,,4
+Joint authors,Senate,A1315,A1390,SB241,SB241,,4
+Joint authors,Senate,A1335,A1390,SB241,SB241,,4
+Joint authors,Senate,A1335,A1365,SB242,SB242,,4
+Joint authors,Senate,A1110,A1365,SB242,SB242,,4
+Joint authors,Senate,A1365,A1390,SB242,SB242,,4
+Joint authors,Senate,A1110,A1335,SB242,SB242,,4
+Joint authors,Senate,A1335,A1390,SB242,SB242,,4
+Joint authors,Senate,A1110,A1390,SB242,SB242,,4
+Joint authors,Senate,A1315,A1365,SB243,SB243,,4
+Joint authors,Senate,A1335,A1365,SB243,SB243,,4
+Joint authors,Senate,A1110,A1365,SB243,SB243,,4
+Joint authors,Senate,A1315,A1335,SB243,SB243,,4
+Joint authors,Senate,A1110,A1315,SB243,SB243,,4
+Joint authors,Senate,A1110,A1335,SB243,SB243,,4
+Joint authors,Senate,A1365,A1390,SB250,SB250,,2
+Joint authors,Senate,A1365,A1390,SB251,SB251,,2
+Joint authors,Senate,A1365,A1390,SB254,SB254,,2
+Joint authors,Senate,A1365,A1390,SB255,SB255,,2
+Joint authors,Senate,A1010,A1045,SB287,SB287,,2
+Joint authors,Senate,A1045,A1375,SB292,SB292,,2
+Joint authors,Senate,A1260,A1315,SB293,SB293,,23
+Joint authors,Senate,A1260,A1405,SB293,SB293,,23
+Joint authors,Senate,A1055,A1260,SB293,SB293,,23
+Joint authors,Senate,A1010,A1260,SB293,SB293,,23
+Joint authors,Senate,A1260,A1445,SB293,SB293,,23
+Joint authors,Senate,A1195,A1260,SB293,SB293,,23
+Joint authors,Senate,A1260,A1380,SB293,SB293,,23
+Joint authors,Senate,A1050,A1260,SB293,SB293,,23
+Joint authors,Senate,A1260,A1385,SB293,SB293,,23
+Joint authors,Senate,A1250,A1260,SB293,SB293,,23
+Joint authors,Senate,A1135,A1260,SB293,SB293,,23
+Joint authors,Senate,A1260,A1345,SB293,SB293,,23
+Joint authors,Senate,A1105,A1260,SB293,SB293,,23
+Joint authors,Senate,A1260,A1395,SB293,SB293,,23
+Joint authors,Senate,A1260,A1355,SB293,SB293,,23
+Joint authors,Senate,A1260,A1425,SB293,SB293,,23
+Joint authors,Senate,A1260,A1285,SB293,SB293,,23
+Joint authors,Senate,A1045,A1260,SB293,SB293,,23
+Joint authors,Senate,A1025,A1260,SB293,SB293,,23
+Joint authors,Senate,A1260,A1375,SB293,SB293,,23
+Joint authors,Senate,A1260,A1625,SB293,SB293,,23
+Joint authors,Senate,A1260,A1700,SB293,SB293,,23
+Joint authors,Senate,A1315,A1405,SB293,SB293,,23
+Joint authors,Senate,A1055,A1315,SB293,SB293,,23
+Joint authors,Senate,A1010,A1315,SB293,SB293,,23
+Joint authors,Senate,A1315,A1445,SB293,SB293,,23
+Joint authors,Senate,A1195,A1315,SB293,SB293,,23
+Joint authors,Senate,A1315,A1380,SB293,SB293,,23
+Joint authors,Senate,A1050,A1315,SB293,SB293,,23
+Joint authors,Senate,A1315,A1385,SB293,SB293,,23
+Joint authors,Senate,A1250,A1315,SB293,SB293,,23
+Joint authors,Senate,A1135,A1315,SB293,SB293,,23
+Joint authors,Senate,A1315,A1345,SB293,SB293,,23
+Joint authors,Senate,A1105,A1315,SB293,SB293,,23
+Joint authors,Senate,A1315,A1395,SB293,SB293,,23
+Joint authors,Senate,A1315,A1355,SB293,SB293,,23
+Joint authors,Senate,A1315,A1425,SB293,SB293,,23
+Joint authors,Senate,A1285,A1315,SB293,SB293,,23
+Joint authors,Senate,A1045,A1315,SB293,SB293,,23
+Joint authors,Senate,A1025,A1315,SB293,SB293,,23
+Joint authors,Senate,A1315,A1375,SB293,SB293,,23
+Joint authors,Senate,A1315,A1625,SB293,SB293,,23
+Joint authors,Senate,A1315,A1700,SB293,SB293,,23
+Joint authors,Senate,A1055,A1405,SB293,SB293,,23
+Joint authors,Senate,A1010,A1405,SB293,SB293,,23
+Joint authors,Senate,A1405,A1445,SB293,SB293,,23
+Joint authors,Senate,A1195,A1405,SB293,SB293,,23
+Joint authors,Senate,A1380,A1405,SB293,SB293,,23
+Joint authors,Senate,A1050,A1405,SB293,SB293,,23
+Joint authors,Senate,A1385,A1405,SB293,SB293,,23
+Joint authors,Senate,A1250,A1405,SB293,SB293,,23
+Joint authors,Senate,A1135,A1405,SB293,SB293,,23
+Joint authors,Senate,A1345,A1405,SB293,SB293,,23
+Joint authors,Senate,A1105,A1405,SB293,SB293,,23
+Joint authors,Senate,A1395,A1405,SB293,SB293,,23
+Joint authors,Senate,A1355,A1405,SB293,SB293,,23
+Joint authors,Senate,A1405,A1425,SB293,SB293,,23
+Joint authors,Senate,A1285,A1405,SB293,SB293,,23
+Joint authors,Senate,A1045,A1405,SB293,SB293,,23
+Joint authors,Senate,A1025,A1405,SB293,SB293,,23
+Joint authors,Senate,A1375,A1405,SB293,SB293,,23
+Joint authors,Senate,A1405,A1625,SB293,SB293,,23
+Joint authors,Senate,A1405,A1700,SB293,SB293,,23
+Joint authors,Senate,A1010,A1055,SB293,SB293,,23
+Joint authors,Senate,A1055,A1445,SB293,SB293,,23
+Joint authors,Senate,A1055,A1195,SB293,SB293,,23
+Joint authors,Senate,A1055,A1380,SB293,SB293,,23
+Joint authors,Senate,A1050,A1055,SB293,SB293,,23
+Joint authors,Senate,A1055,A1385,SB293,SB293,,23
+Joint authors,Senate,A1055,A1250,SB293,SB293,,23
+Joint authors,Senate,A1055,A1135,SB293,SB293,,23
+Joint authors,Senate,A1055,A1345,SB293,SB293,,23
+Joint authors,Senate,A1055,A1105,SB293,SB293,,23
+Joint authors,Senate,A1055,A1395,SB293,SB293,,23
+Joint authors,Senate,A1055,A1355,SB293,SB293,,23
+Joint authors,Senate,A1055,A1425,SB293,SB293,,23
+Joint authors,Senate,A1055,A1285,SB293,SB293,,23
+Joint authors,Senate,A1045,A1055,SB293,SB293,,23
+Joint authors,Senate,A1025,A1055,SB293,SB293,,23
+Joint authors,Senate,A1055,A1375,SB293,SB293,,23
+Joint authors,Senate,A1055,A1625,SB293,SB293,,23
+Joint authors,Senate,A1055,A1700,SB293,SB293,,23
+Joint authors,Senate,A1010,A1445,SB293,SB293,,23
+Joint authors,Senate,A1010,A1195,SB293,SB293,,23
+Joint authors,Senate,A1010,A1380,SB293,SB293,,23
+Joint authors,Senate,A1010,A1050,SB293,SB293,,23
+Joint authors,Senate,A1010,A1385,SB293,SB293,,23
+Joint authors,Senate,A1010,A1250,SB293,SB293,,23
+Joint authors,Senate,A1010,A1135,SB293,SB293,,23
+Joint authors,Senate,A1010,A1345,SB293,SB293,,23
+Joint authors,Senate,A1010,A1105,SB293,SB293,,23
+Joint authors,Senate,A1010,A1395,SB293,SB293,,23
+Joint authors,Senate,A1010,A1355,SB293,SB293,,23
+Joint authors,Senate,A1010,A1425,SB293,SB293,,23
+Joint authors,Senate,A1010,A1285,SB293,SB293,,23
+Joint authors,Senate,A1010,A1045,SB293,SB293,,23
+Joint authors,Senate,A1010,A1025,SB293,SB293,,23
+Joint authors,Senate,A1010,A1375,SB293,SB293,,23
+Joint authors,Senate,A1010,A1625,SB293,SB293,,23
+Joint authors,Senate,A1010,A1700,SB293,SB293,,23
+Joint authors,Senate,A1195,A1445,SB293,SB293,,23
+Joint authors,Senate,A1380,A1445,SB293,SB293,,23
+Joint authors,Senate,A1050,A1445,SB293,SB293,,23
+Joint authors,Senate,A1385,A1445,SB293,SB293,,23
+Joint authors,Senate,A1250,A1445,SB293,SB293,,23
+Joint authors,Senate,A1135,A1445,SB293,SB293,,23
+Joint authors,Senate,A1345,A1445,SB293,SB293,,23
+Joint authors,Senate,A1105,A1445,SB293,SB293,,23
+Joint authors,Senate,A1395,A1445,SB293,SB293,,23
+Joint authors,Senate,A1355,A1445,SB293,SB293,,23
+Joint authors,Senate,A1425,A1445,SB293,SB293,,23
+Joint authors,Senate,A1285,A1445,SB293,SB293,,23
+Joint authors,Senate,A1045,A1445,SB293,SB293,,23
+Joint authors,Senate,A1025,A1445,SB293,SB293,,23
+Joint authors,Senate,A1375,A1445,SB293,SB293,,23
+Joint authors,Senate,A1445,A1625,SB293,SB293,,23
+Joint authors,Senate,A1445,A1700,SB293,SB293,,23
+Joint authors,Senate,A1195,A1380,SB293,SB293,,23
+Joint authors,Senate,A1050,A1195,SB293,SB293,,23
+Joint authors,Senate,A1195,A1385,SB293,SB293,,23
+Joint authors,Senate,A1195,A1250,SB293,SB293,,23
+Joint authors,Senate,A1135,A1195,SB293,SB293,,23
+Joint authors,Senate,A1195,A1345,SB293,SB293,,23
+Joint authors,Senate,A1105,A1195,SB293,SB293,,23
+Joint authors,Senate,A1195,A1395,SB293,SB293,,23
+Joint authors,Senate,A1195,A1355,SB293,SB293,,23
+Joint authors,Senate,A1195,A1425,SB293,SB293,,23
+Joint authors,Senate,A1195,A1285,SB293,SB293,,23
+Joint authors,Senate,A1045,A1195,SB293,SB293,,23
+Joint authors,Senate,A1025,A1195,SB293,SB293,,23
+Joint authors,Senate,A1195,A1375,SB293,SB293,,23
+Joint authors,Senate,A1195,A1625,SB293,SB293,,23
+Joint authors,Senate,A1195,A1700,SB293,SB293,,23
+Joint authors,Senate,A1050,A1380,SB293,SB293,,23
+Joint authors,Senate,A1380,A1385,SB293,SB293,,23
+Joint authors,Senate,A1250,A1380,SB293,SB293,,23
+Joint authors,Senate,A1135,A1380,SB293,SB293,,23
+Joint authors,Senate,A1345,A1380,SB293,SB293,,23
+Joint authors,Senate,A1105,A1380,SB293,SB293,,23
+Joint authors,Senate,A1380,A1395,SB293,SB293,,23
+Joint authors,Senate,A1355,A1380,SB293,SB293,,23
+Joint authors,Senate,A1380,A1425,SB293,SB293,,23
+Joint authors,Senate,A1285,A1380,SB293,SB293,,23
+Joint authors,Senate,A1045,A1380,SB293,SB293,,23
+Joint authors,Senate,A1025,A1380,SB293,SB293,,23
+Joint authors,Senate,A1375,A1380,SB293,SB293,,23
+Joint authors,Senate,A1380,A1625,SB293,SB293,,23
+Joint authors,Senate,A1380,A1700,SB293,SB293,,23
+Joint authors,Senate,A1050,A1385,SB293,SB293,,23
+Joint authors,Senate,A1050,A1250,SB293,SB293,,23
+Joint authors,Senate,A1050,A1135,SB293,SB293,,23
+Joint authors,Senate,A1050,A1345,SB293,SB293,,23
+Joint authors,Senate,A1050,A1105,SB293,SB293,,23
+Joint authors,Senate,A1050,A1395,SB293,SB293,,23
+Joint authors,Senate,A1050,A1355,SB293,SB293,,23
+Joint authors,Senate,A1050,A1425,SB293,SB293,,23
+Joint authors,Senate,A1050,A1285,SB293,SB293,,23
+Joint authors,Senate,A1045,A1050,SB293,SB293,,23
+Joint authors,Senate,A1025,A1050,SB293,SB293,,23
+Joint authors,Senate,A1050,A1375,SB293,SB293,,23
+Joint authors,Senate,A1050,A1625,SB293,SB293,,23
+Joint authors,Senate,A1050,A1700,SB293,SB293,,23
+Joint authors,Senate,A1250,A1385,SB293,SB293,,23
+Joint authors,Senate,A1135,A1385,SB293,SB293,,23
+Joint authors,Senate,A1345,A1385,SB293,SB293,,23
+Joint authors,Senate,A1105,A1385,SB293,SB293,,23
+Joint authors,Senate,A1385,A1395,SB293,SB293,,23
+Joint authors,Senate,A1355,A1385,SB293,SB293,,23
+Joint authors,Senate,A1385,A1425,SB293,SB293,,23
+Joint authors,Senate,A1285,A1385,SB293,SB293,,23
+Joint authors,Senate,A1045,A1385,SB293,SB293,,23
+Joint authors,Senate,A1025,A1385,SB293,SB293,,23
+Joint authors,Senate,A1375,A1385,SB293,SB293,,23
+Joint authors,Senate,A1385,A1625,SB293,SB293,,23
+Joint authors,Senate,A1385,A1700,SB293,SB293,,23
+Joint authors,Senate,A1135,A1250,SB293,SB293,,23
+Joint authors,Senate,A1250,A1345,SB293,SB293,,23
+Joint authors,Senate,A1105,A1250,SB293,SB293,,23
+Joint authors,Senate,A1250,A1395,SB293,SB293,,23
+Joint authors,Senate,A1250,A1355,SB293,SB293,,23
+Joint authors,Senate,A1250,A1425,SB293,SB293,,23
+Joint authors,Senate,A1250,A1285,SB293,SB293,,23
+Joint authors,Senate,A1045,A1250,SB293,SB293,,23
+Joint authors,Senate,A1025,A1250,SB293,SB293,,23
+Joint authors,Senate,A1250,A1375,SB293,SB293,,23
+Joint authors,Senate,A1250,A1625,SB293,SB293,,23
+Joint authors,Senate,A1250,A1700,SB293,SB293,,23
+Joint authors,Senate,A1135,A1345,SB293,SB293,,23
+Joint authors,Senate,A1105,A1135,SB293,SB293,,23
+Joint authors,Senate,A1135,A1395,SB293,SB293,,23
+Joint authors,Senate,A1135,A1355,SB293,SB293,,23
+Joint authors,Senate,A1135,A1425,SB293,SB293,,23
+Joint authors,Senate,A1135,A1285,SB293,SB293,,23
+Joint authors,Senate,A1045,A1135,SB293,SB293,,23
+Joint authors,Senate,A1025,A1135,SB293,SB293,,23
+Joint authors,Senate,A1135,A1375,SB293,SB293,,23
+Joint authors,Senate,A1135,A1625,SB293,SB293,,23
+Joint authors,Senate,A1135,A1700,SB293,SB293,,23
+Joint authors,Senate,A1105,A1345,SB293,SB293,,23
+Joint authors,Senate,A1345,A1395,SB293,SB293,,23
+Joint authors,Senate,A1345,A1355,SB293,SB293,,23
+Joint authors,Senate,A1345,A1425,SB293,SB293,,23
+Joint authors,Senate,A1285,A1345,SB293,SB293,,23
+Joint authors,Senate,A1045,A1345,SB293,SB293,,23
+Joint authors,Senate,A1025,A1345,SB293,SB293,,23
+Joint authors,Senate,A1345,A1375,SB293,SB293,,23
+Joint authors,Senate,A1345,A1625,SB293,SB293,,23
+Joint authors,Senate,A1345,A1700,SB293,SB293,,23
+Joint authors,Senate,A1105,A1395,SB293,SB293,,23
+Joint authors,Senate,A1105,A1355,SB293,SB293,,23
+Joint authors,Senate,A1105,A1425,SB293,SB293,,23
+Joint authors,Senate,A1105,A1285,SB293,SB293,,23
+Joint authors,Senate,A1045,A1105,SB293,SB293,,23
+Joint authors,Senate,A1025,A1105,SB293,SB293,,23
+Joint authors,Senate,A1105,A1375,SB293,SB293,,23
+Joint authors,Senate,A1105,A1625,SB293,SB293,,23
+Joint authors,Senate,A1105,A1700,SB293,SB293,,23
+Joint authors,Senate,A1355,A1395,SB293,SB293,,23
+Joint authors,Senate,A1395,A1425,SB293,SB293,,23
+Joint authors,Senate,A1285,A1395,SB293,SB293,,23
+Joint authors,Senate,A1045,A1395,SB293,SB293,,23
+Joint authors,Senate,A1025,A1395,SB293,SB293,,23
+Joint authors,Senate,A1375,A1395,SB293,SB293,,23
+Joint authors,Senate,A1395,A1625,SB293,SB293,,23
+Joint authors,Senate,A1395,A1700,SB293,SB293,,23
+Joint authors,Senate,A1355,A1425,SB293,SB293,,23
+Joint authors,Senate,A1285,A1355,SB293,SB293,,23
+Joint authors,Senate,A1045,A1355,SB293,SB293,,23
+Joint authors,Senate,A1025,A1355,SB293,SB293,,23
+Joint authors,Senate,A1355,A1375,SB293,SB293,,23
+Joint authors,Senate,A1355,A1625,SB293,SB293,,23
+Joint authors,Senate,A1355,A1700,SB293,SB293,,23
+Joint authors,Senate,A1285,A1425,SB293,SB293,,23
+Joint authors,Senate,A1045,A1425,SB293,SB293,,23
+Joint authors,Senate,A1025,A1425,SB293,SB293,,23
+Joint authors,Senate,A1375,A1425,SB293,SB293,,23
+Joint authors,Senate,A1425,A1625,SB293,SB293,,23
+Joint authors,Senate,A1425,A1700,SB293,SB293,,23
+Joint authors,Senate,A1045,A1285,SB293,SB293,,23
+Joint authors,Senate,A1025,A1285,SB293,SB293,,23
+Joint authors,Senate,A1285,A1375,SB293,SB293,,23
+Joint authors,Senate,A1285,A1625,SB293,SB293,,23
+Joint authors,Senate,A1285,A1700,SB293,SB293,,23
+Joint authors,Senate,A1025,A1045,SB293,SB293,,23
+Joint authors,Senate,A1045,A1375,SB293,SB293,,23
+Joint authors,Senate,A1045,A1625,SB293,SB293,,23
+Joint authors,Senate,A1045,A1700,SB293,SB293,,23
+Joint authors,Senate,A1025,A1375,SB293,SB293,,23
+Joint authors,Senate,A1025,A1625,SB293,SB293,,23
+Joint authors,Senate,A1025,A1700,SB293,SB293,,23
+Joint authors,Senate,A1375,A1625,SB293,SB293,,23
+Joint authors,Senate,A1375,A1700,SB293,SB293,,23
+Joint authors,Senate,A1625,A1700,SB293,SB293,,23
+Joint authors,Senate,A1315,A1625,SB294,SB294,,10
+Joint authors,Senate,A1330,A1625,SB294,SB294,,10
+Joint authors,Senate,A1365,A1625,SB294,SB294,,10
+Joint authors,Senate,A1335,A1625,SB294,SB294,,10
+Joint authors,Senate,A1250,A1625,SB294,SB294,,10
+Joint authors,Senate,A1110,A1625,SB294,SB294,,10
+Joint authors,Senate,A1115,A1625,SB294,SB294,,10
+Joint authors,Senate,A1390,A1625,SB294,SB294,,10
+Joint authors,Senate,A1625,A1700,SB294,SB294,,10
+Joint authors,Senate,A1315,A1330,SB294,SB294,,10
+Joint authors,Senate,A1315,A1365,SB294,SB294,,10
+Joint authors,Senate,A1315,A1335,SB294,SB294,,10
+Joint authors,Senate,A1250,A1315,SB294,SB294,,10
+Joint authors,Senate,A1110,A1315,SB294,SB294,,10
+Joint authors,Senate,A1115,A1315,SB294,SB294,,10
+Joint authors,Senate,A1315,A1390,SB294,SB294,,10
+Joint authors,Senate,A1315,A1700,SB294,SB294,,10
+Joint authors,Senate,A1330,A1365,SB294,SB294,,10
+Joint authors,Senate,A1330,A1335,SB294,SB294,,10
+Joint authors,Senate,A1250,A1330,SB294,SB294,,10
+Joint authors,Senate,A1110,A1330,SB294,SB294,,10
+Joint authors,Senate,A1115,A1330,SB294,SB294,,10
+Joint authors,Senate,A1330,A1390,SB294,SB294,,10
+Joint authors,Senate,A1330,A1700,SB294,SB294,,10
+Joint authors,Senate,A1335,A1365,SB294,SB294,,10
+Joint authors,Senate,A1250,A1365,SB294,SB294,,10
+Joint authors,Senate,A1110,A1365,SB294,SB294,,10
+Joint authors,Senate,A1115,A1365,SB294,SB294,,10
+Joint authors,Senate,A1365,A1390,SB294,SB294,,10
+Joint authors,Senate,A1365,A1700,SB294,SB294,,10
+Joint authors,Senate,A1250,A1335,SB294,SB294,,10
+Joint authors,Senate,A1110,A1335,SB294,SB294,,10
+Joint authors,Senate,A1115,A1335,SB294,SB294,,10
+Joint authors,Senate,A1335,A1390,SB294,SB294,,10
+Joint authors,Senate,A1335,A1700,SB294,SB294,,10
+Joint authors,Senate,A1110,A1250,SB294,SB294,,10
+Joint authors,Senate,A1115,A1250,SB294,SB294,,10
+Joint authors,Senate,A1250,A1390,SB294,SB294,,10
+Joint authors,Senate,A1250,A1700,SB294,SB294,,10
+Joint authors,Senate,A1110,A1115,SB294,SB294,,10
+Joint authors,Senate,A1110,A1390,SB294,SB294,,10
+Joint authors,Senate,A1110,A1700,SB294,SB294,,10
+Joint authors,Senate,A1115,A1390,SB294,SB294,,10
+Joint authors,Senate,A1115,A1700,SB294,SB294,,10
+Joint authors,Senate,A1390,A1700,SB294,SB294,,10
+Joint authors,Senate,A1335,A1365,SB308,SB308,,3
+Joint authors,Senate,A1110,A1335,SB308,SB308,,3
+Joint authors,Senate,A1110,A1365,SB308,SB308,,3
+Joint authors,Senate,A1335,A1365,SB309,SB309,,2
+Joint authors,Senate,A1365,A1390,SB310,SB310,,2
+Joint authors,Senate,A1110,A1335,SB327,SB327,,2
+Joint authors,Senate,A1010,A1045,SB338,SB338,,16
+Joint authors,Senate,A1045,A1445,SB338,SB338,,16
+Joint authors,Senate,A1045,A1195,SB338,SB338,,16
+Joint authors,Senate,A1045,A1380,SB338,SB338,,16
+Joint authors,Senate,A1045,A1050,SB338,SB338,,16
+Joint authors,Senate,A1045,A1385,SB338,SB338,,16
+Joint authors,Senate,A1045,A1250,SB338,SB338,,16
+Joint authors,Senate,A1045,A1260,SB338,SB338,,16
+Joint authors,Senate,A1045,A1135,SB338,SB338,,16
+Joint authors,Senate,A1045,A1105,SB338,SB338,,16
+Joint authors,Senate,A1045,A1395,SB338,SB338,,16
+Joint authors,Senate,A1045,A1355,SB338,SB338,,16
+Joint authors,Senate,A1045,A1425,SB338,SB338,,16
+Joint authors,Senate,A1045,A1285,SB338,SB338,,16
+Joint authors,Senate,A1045,A1375,SB338,SB338,,16
+Joint authors,Senate,A1010,A1445,SB338,SB338,,16
+Joint authors,Senate,A1010,A1195,SB338,SB338,,16
+Joint authors,Senate,A1010,A1380,SB338,SB338,,16
+Joint authors,Senate,A1010,A1050,SB338,SB338,,16
+Joint authors,Senate,A1010,A1385,SB338,SB338,,16
+Joint authors,Senate,A1010,A1250,SB338,SB338,,16
+Joint authors,Senate,A1010,A1260,SB338,SB338,,16
+Joint authors,Senate,A1010,A1135,SB338,SB338,,16
+Joint authors,Senate,A1010,A1105,SB338,SB338,,16
+Joint authors,Senate,A1010,A1395,SB338,SB338,,16
+Joint authors,Senate,A1010,A1355,SB338,SB338,,16
+Joint authors,Senate,A1010,A1425,SB338,SB338,,16
+Joint authors,Senate,A1010,A1285,SB338,SB338,,16
+Joint authors,Senate,A1010,A1375,SB338,SB338,,16
+Joint authors,Senate,A1195,A1445,SB338,SB338,,16
+Joint authors,Senate,A1380,A1445,SB338,SB338,,16
+Joint authors,Senate,A1050,A1445,SB338,SB338,,16
+Joint authors,Senate,A1385,A1445,SB338,SB338,,16
+Joint authors,Senate,A1250,A1445,SB338,SB338,,16
+Joint authors,Senate,A1260,A1445,SB338,SB338,,16
+Joint authors,Senate,A1135,A1445,SB338,SB338,,16
+Joint authors,Senate,A1105,A1445,SB338,SB338,,16
+Joint authors,Senate,A1395,A1445,SB338,SB338,,16
+Joint authors,Senate,A1355,A1445,SB338,SB338,,16
+Joint authors,Senate,A1425,A1445,SB338,SB338,,16
+Joint authors,Senate,A1285,A1445,SB338,SB338,,16
+Joint authors,Senate,A1375,A1445,SB338,SB338,,16
+Joint authors,Senate,A1195,A1380,SB338,SB338,,16
+Joint authors,Senate,A1050,A1195,SB338,SB338,,16
+Joint authors,Senate,A1195,A1385,SB338,SB338,,16
+Joint authors,Senate,A1195,A1250,SB338,SB338,,16
+Joint authors,Senate,A1195,A1260,SB338,SB338,,16
+Joint authors,Senate,A1135,A1195,SB338,SB338,,16
+Joint authors,Senate,A1105,A1195,SB338,SB338,,16
+Joint authors,Senate,A1195,A1395,SB338,SB338,,16
+Joint authors,Senate,A1195,A1355,SB338,SB338,,16
+Joint authors,Senate,A1195,A1425,SB338,SB338,,16
+Joint authors,Senate,A1195,A1285,SB338,SB338,,16
+Joint authors,Senate,A1195,A1375,SB338,SB338,,16
+Joint authors,Senate,A1050,A1380,SB338,SB338,,16
+Joint authors,Senate,A1380,A1385,SB338,SB338,,16
+Joint authors,Senate,A1250,A1380,SB338,SB338,,16
+Joint authors,Senate,A1260,A1380,SB338,SB338,,16
+Joint authors,Senate,A1135,A1380,SB338,SB338,,16
+Joint authors,Senate,A1105,A1380,SB338,SB338,,16
+Joint authors,Senate,A1380,A1395,SB338,SB338,,16
+Joint authors,Senate,A1355,A1380,SB338,SB338,,16
+Joint authors,Senate,A1380,A1425,SB338,SB338,,16
+Joint authors,Senate,A1285,A1380,SB338,SB338,,16
+Joint authors,Senate,A1375,A1380,SB338,SB338,,16
+Joint authors,Senate,A1050,A1385,SB338,SB338,,16
+Joint authors,Senate,A1050,A1250,SB338,SB338,,16
+Joint authors,Senate,A1050,A1260,SB338,SB338,,16
+Joint authors,Senate,A1050,A1135,SB338,SB338,,16
+Joint authors,Senate,A1050,A1105,SB338,SB338,,16
+Joint authors,Senate,A1050,A1395,SB338,SB338,,16
+Joint authors,Senate,A1050,A1355,SB338,SB338,,16
+Joint authors,Senate,A1050,A1425,SB338,SB338,,16
+Joint authors,Senate,A1050,A1285,SB338,SB338,,16
+Joint authors,Senate,A1050,A1375,SB338,SB338,,16
+Joint authors,Senate,A1250,A1385,SB338,SB338,,16
+Joint authors,Senate,A1260,A1385,SB338,SB338,,16
+Joint authors,Senate,A1135,A1385,SB338,SB338,,16
+Joint authors,Senate,A1105,A1385,SB338,SB338,,16
+Joint authors,Senate,A1385,A1395,SB338,SB338,,16
+Joint authors,Senate,A1355,A1385,SB338,SB338,,16
+Joint authors,Senate,A1385,A1425,SB338,SB338,,16
+Joint authors,Senate,A1285,A1385,SB338,SB338,,16
+Joint authors,Senate,A1375,A1385,SB338,SB338,,16
+Joint authors,Senate,A1250,A1260,SB338,SB338,,16
+Joint authors,Senate,A1135,A1250,SB338,SB338,,16
+Joint authors,Senate,A1105,A1250,SB338,SB338,,16
+Joint authors,Senate,A1250,A1395,SB338,SB338,,16
+Joint authors,Senate,A1250,A1355,SB338,SB338,,16
+Joint authors,Senate,A1250,A1425,SB338,SB338,,16
+Joint authors,Senate,A1250,A1285,SB338,SB338,,16
+Joint authors,Senate,A1250,A1375,SB338,SB338,,16
+Joint authors,Senate,A1135,A1260,SB338,SB338,,16
+Joint authors,Senate,A1105,A1260,SB338,SB338,,16
+Joint authors,Senate,A1260,A1395,SB338,SB338,,16
+Joint authors,Senate,A1260,A1355,SB338,SB338,,16
+Joint authors,Senate,A1260,A1425,SB338,SB338,,16
+Joint authors,Senate,A1260,A1285,SB338,SB338,,16
+Joint authors,Senate,A1260,A1375,SB338,SB338,,16
+Joint authors,Senate,A1105,A1135,SB338,SB338,,16
+Joint authors,Senate,A1135,A1395,SB338,SB338,,16
+Joint authors,Senate,A1135,A1355,SB338,SB338,,16
+Joint authors,Senate,A1135,A1425,SB338,SB338,,16
+Joint authors,Senate,A1135,A1285,SB338,SB338,,16
+Joint authors,Senate,A1135,A1375,SB338,SB338,,16
+Joint authors,Senate,A1105,A1395,SB338,SB338,,16
+Joint authors,Senate,A1105,A1355,SB338,SB338,,16
+Joint authors,Senate,A1105,A1425,SB338,SB338,,16
+Joint authors,Senate,A1105,A1285,SB338,SB338,,16
+Joint authors,Senate,A1105,A1375,SB338,SB338,,16
+Joint authors,Senate,A1355,A1395,SB338,SB338,,16
+Joint authors,Senate,A1395,A1425,SB338,SB338,,16
+Joint authors,Senate,A1285,A1395,SB338,SB338,,16
+Joint authors,Senate,A1375,A1395,SB338,SB338,,16
+Joint authors,Senate,A1355,A1425,SB338,SB338,,16
+Joint authors,Senate,A1285,A1355,SB338,SB338,,16
+Joint authors,Senate,A1355,A1375,SB338,SB338,,16
+Joint authors,Senate,A1285,A1425,SB338,SB338,,16
+Joint authors,Senate,A1375,A1425,SB338,SB338,,16
+Joint authors,Senate,A1285,A1375,SB338,SB338,,16
+Joint authors,Senate,A1050,A1380,SB496,SB496,,2
+Joint authors,Senate,A1110,A1335,SJR9,SJR9,,2
+Joint authors,Senate,A1115,A1365,SJR15,SJR15,,2
+Companion bills: Identical,Both chambers,A1625,A2555,HB1009 & SB227,HB1009,SB227,
+Duplicate bills,House,A2040,A3595,HB101 & HB1247,HB101,HB1247,
+Duplicate bills,House,A2150,A3595,HB101 & HB855,HB101,HB855,
+Companion bills: Very Similar,Both chambers,A1110,A3595,HB101 & SB109,HB101,SB109,
+Companion bills: Identical,Both chambers,A1700,A3595,HB101 & SB31,HB101,SB31,
+Duplicate bills,House,A3595,A4275,HB102 & HB1173,HB102,HB1173,
+Companion bills: Similar,Both chambers,A1110,A3595,HB102 & SB109,HB102,SB109,
+Companion bills: Similar,Both chambers,A1315,A3595,HB102 & SB229,HB102,SB229,
+Companion bills: Similar,Both chambers,A1365,A3595,HB102 & SB229,HB102,SB229,
+Companion bills: Similar,Both chambers,A1335,A3595,HB102 & SB229,HB102,SB229,
+Companion bills: Similar,Both chambers,A1110,A3595,HB102 & SB229,HB102,SB229,
+Companion bills: Similar,Both chambers,A1390,A3595,HB102 & SB229,HB102,SB229,
+Companion bills: Similar,Both chambers,A1700,A3595,HB102 & SB31,HB102,SB31,
+Companion bills: Identical,Both chambers,A1010,A2995,HB1025 & SB396,HB1025,SB396,
+Duplicate bills,House,A2995,A4385,HB1040 & HB1468,HB1040,HB1468,
+Companion bills: Identical,Both chambers,A1115,A4765,HB1050 & SB465,HB1050,SB465,
+Duplicate bills,House,A3735,A4765,HB1051 & HB110,HB1051,HB110,
+Duplicate bills,House,A4765,A4930,HB1051 & HB132,HB1051,HB132,
+Duplicate bills,House,A2150,A4765,HB1051 & HB856,HB1051,HB856,
+Companion bills: Very Similar,Both chambers,A1335,A4765,HB1051 & SB295,HB1051,SB295,
+Companion bills: Identical,Both chambers,A1380,A4405,HB1059 & SB164,HB1059,SB164,
+Companion bills: Identical,Both chambers,A1365,A3310,HB1062 & SB365,HB1062,SB365,
+Companion bills: Identical,Both chambers,A1335,A3335,HB1068 & SB375,HB1068,SB375,
+Companion bills: Identical,Both chambers,A1330,A4930,HB1078 & SB333,HB1078,SB333,
+Duplicate bills,House,A4910,A4955,HB1081 & HB735,HB1081,HB735,
+Companion bills: Very Similar,Both chambers,A1625,A4955,HB1081 & SB294,HB1081,SB294,
+Companion bills: Very Similar,Both chambers,A1315,A4955,HB1081 & SB294,HB1081,SB294,
+Companion bills: Very Similar,Both chambers,A1330,A4955,HB1081 & SB294,HB1081,SB294,
+Companion bills: Very Similar,Both chambers,A1365,A4955,HB1081 & SB294,HB1081,SB294,
+Companion bills: Very Similar,Both chambers,A1335,A4955,HB1081 & SB294,HB1081,SB294,
+Companion bills: Very Similar,Both chambers,A1250,A4955,HB1081 & SB294,HB1081,SB294,
+Companion bills: Very Similar,Both chambers,A1110,A4955,HB1081 & SB294,HB1081,SB294,
+Companion bills: Very Similar,Both chambers,A1115,A4955,HB1081 & SB294,HB1081,SB294,
+Companion bills: Very Similar,Both chambers,A1390,A4955,HB1081 & SB294,HB1081,SB294,
+Companion bills: Very Similar,Both chambers,A1700,A4955,HB1081 & SB294,HB1081,SB294,
+Companion bills: Identical,Both chambers,A1625,A4285,HB1093 & SB294,HB1093,SB294,
+Companion bills: Identical,Both chambers,A1315,A4285,HB1093 & SB294,HB1093,SB294,
+Companion bills: Identical,Both chambers,A1330,A4285,HB1093 & SB294,HB1093,SB294,
+Companion bills: Identical,Both chambers,A1365,A4285,HB1093 & SB294,HB1093,SB294,
+Companion bills: Identical,Both chambers,A1335,A4285,HB1093 & SB294,HB1093,SB294,
+Companion bills: Identical,Both chambers,A1250,A4285,HB1093 & SB294,HB1093,SB294,
+Companion bills: Identical,Both chambers,A1110,A4285,HB1093 & SB294,HB1093,SB294,
+Companion bills: Identical,Both chambers,A1115,A4285,HB1093 & SB294,HB1093,SB294,
+Companion bills: Identical,Both chambers,A1390,A4285,HB1093 & SB294,HB1093,SB294,
+Companion bills: Identical,Both chambers,A1700,A4285,HB1093 & SB294,HB1093,SB294,
+Duplicate bills,House,A4165,A5080,HB1095 & HB1186,HB1095,HB1186,
+Duplicate bills,House,A4165,A4865,HB1095 & HB758,HB1095,HB758,
+Companion bills: Similar,Both chambers,A1390,A3110,HB1096 & SB310,HB1096,SB310,
+Companion bills: Similar,Both chambers,A1365,A3110,HB1096 & SB310,HB1096,SB310,
+Duplicate bills,House,A3735,A4930,HB110 & HB132,HB110,HB132,
+Duplicate bills,House,A2150,A3735,HB110 & HB856,HB110,HB856,
+Duplicate bills,House,A3735,A4765,HB110 & HB972,HB110,HB972,
+Companion bills: Very Similar,Both chambers,A1335,A3735,HB110 & SB295,HB110,SB295,
+Duplicate bills,House,A3110,A4285,HB1109 & HB141,HB1109,HB141,
+Companion bills: Similar,Both chambers,A1110,A3110,HB1109 & SB109,HB1109,SB109,
+Companion bills: Similar,Both chambers,A1700,A3110,HB1109 & SB31,HB1109,SB31,
+Companion bills: Identical,Both chambers,A1330,A4000,HB111 & SB273,HB111,SB273,
+Companion bills: Identical,Both chambers,A1110,A3110,HB1110 & SB109,HB1110,SB109,
+Companion bills: Very Similar,Both chambers,A1700,A3110,HB1110 & SB31,HB1110,SB31,
+Companion bills: Very Similar,Both chambers,A1700,A3655,HB1120 & SB56,HB1120,SB56,
+Companion bills: Identical,Both chambers,A1115,A4285,HB113 & SB313,HB113,SB313,
+Companion bills: Identical,Both chambers,A1195,A3585,HB1132 & SB307,HB1132,SB307,
+Companion bills: Very Similar,Both chambers,A1260,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1315,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1405,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1055,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1010,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1445,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1195,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1380,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1050,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1385,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1250,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1135,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1345,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1105,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1395,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1355,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1425,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1285,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1045,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1025,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1375,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1625,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Very Similar,Both chambers,A1700,A3335,HB1139 & SB293,HB1139,SB293,
+Companion bills: Identical,Both chambers,A1700,A4215,HB1143 & SB69,HB1143,SB69,
+Companion bills: Identical,Both chambers,A1700,A4215,HB1145 & SB78,HB1145,SB78,
+Companion bills: Identical,Both chambers,A1700,A4215,HB1146 & SB84,HB1146,SB84,
+Companion bills: Identical,Both chambers,A1700,A4215,HB1152 & SB68,HB1152,SB68,
+Companion bills: Identical,Both chambers,A1315,A3445,HB1153 & SB233,HB1153,SB233,
+Companion bills: Identical,Both chambers,A1365,A3445,HB1153 & SB233,HB1153,SB233,
+Companion bills: Identical,Both chambers,A1335,A3445,HB1153 & SB233,HB1153,SB233,
+Companion bills: Identical,Both chambers,A1110,A3445,HB1153 & SB233,HB1153,SB233,
+Companion bills: Identical,Both chambers,A1390,A3445,HB1153 & SB233,HB1153,SB233,
+Duplicate bills,House,A2040,A4255,HB1155 & HB807,HB1155,HB807,
+Companion bills: Identical,Both chambers,A1045,A4255,HB1156 & SB290,HB1156,SB290,
+Duplicate bills,House,A4290,A4385,HB1158 & HB1469,HB1158,HB1469,
+Companion bills: Very Similar,Both chambers,A1050,A4705,HB117 & SB458,HB117,SB458,
+Companion bills: Similar,Both chambers,A1110,A4275,HB1173 & SB109,HB1173,SB109,
+Companion bills: Similar,Both chambers,A1700,A4275,HB1173 & SB31,HB1173,SB31,
+Duplicate bills,House,A4870,A5045,HB1184 & HB1242,HB1184,HB1242,
+Duplicate bills,House,A4865,A5080,HB1186 & HB758,HB1186,HB758,
+Companion bills: Identical,Both chambers,A1365,A2150,HB1194 & SB404,HB1194,SB404,
+Duplicate bills,House,A3310,A4495,HB1195 & HB178,HB1195,HB178,
+Companion bills: Identical,Both chambers,A1700,A3155,HB1199 & SB63,HB1199,SB63,
+Companion bills: Similar,Both chambers,A1050,A4575,HB1210 & SB458,HB1210,SB458,
+Duplicate bills,House,A3155,A3780,HB1212 & HB508,HB1212,HB508,
+Duplicate bills,House,A3155,A3780,HB1213 & HB404,HB1213,HB404,
+Companion bills: Identical,Both chambers,A1390,A3155,HB1213 & SB254,HB1213,SB254,
+Companion bills: Identical,Both chambers,A1365,A3155,HB1213 & SB254,HB1213,SB254,
+Companion bills: Identical,Both chambers,A1110,A3155,HB1219 & SB118,HB1219,SB118,
+Companion bills: Identical,Both chambers,A1365,A3155,HB1219 & SB118,HB1219,SB118,
+Companion bills: Identical,Both chambers,A1335,A3155,HB1219 & SB118,HB1219,SB118,
+Duplicate bills,House,A4870,A5105,HB1226 & HB1244,HB1226,HB1244,
+Companion bills: Very Similar,Both chambers,A1625,A2360,HB1229 & SB218,HB1229,SB218,
+Companion bills: Identical,Both chambers,A1110,A2835,HB123 & SB99,HB123,SB99,
+Companion bills: Very Similar,Both chambers,A1110,A2360,HB1230 & SB125,HB1230,SB125,
+Companion bills: Identical,Both chambers,A1045,A2455,HB1239 & SB286,HB1239,SB286,
+Companion bills: Identical,Both chambers,A1285,A4485,HB124 & SB331,HB124,SB331,
+Duplicate bills,House,A4870,A5105,HB1240 & HB675,HB1240,HB675,
+Companion bills: Very Similar,Both chambers,A1110,A4870,HB1240 & SB106,HB1240,SB106,
+Companion bills: Very Similar,Both chambers,A1335,A4870,HB1241 & SB295,HB1241,SB295,
+Companion bills: Similar,Both chambers,A1700,A2360,HB1245 & SB46,HB1245,SB46,
+Duplicate bills,House,A2040,A2150,HB1247 & HB855,HB1247,HB855,
+Companion bills: Very Similar,Both chambers,A1110,A2040,HB1247 & SB109,HB1247,SB109,
+Companion bills: Identical,Both chambers,A1700,A2040,HB1247 & SB31,HB1247,SB31,
+Companion bills: Identical,Both chambers,A1700,A2900,HB125 & SB51,HB125,SB51,
+Duplicate bills,House,A2040,A2410,HB1265 & HB646,HB1265,HB646,
+Companion bills: Identical,Both chambers,A1110,A2040,HB1265 & SB106,HB1265,SB106,
+Duplicate bills,House,A4925,A4940,HB1268 & HB947,HB1268,HB947,
+Companion bills: Similar,Both chambers,A1260,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1315,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1405,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1055,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1010,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1445,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1195,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1380,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1050,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1385,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1250,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1135,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1345,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1105,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1395,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1355,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1425,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1285,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1045,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1025,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1375,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1625,A4845,HB1271 & SB293,HB1271,SB293,
+Companion bills: Similar,Both chambers,A1700,A4845,HB1271 & SB293,HB1271,SB293,
+Duplicate bills,House,A4710,A4845,HB1272 & HB734,HB1272,HB734,
+Companion bills: Identical,Both chambers,A1115,A4785,HB1282 & SB349,HB1282,SB349,
+Duplicate bills,House,A2150,A4930,HB132 & HB856,HB132,HB856,
+Duplicate bills,House,A4765,A4930,HB132 & HB972,HB132,HB972,
+Companion bills: Very Similar,Both chambers,A1335,A4930,HB132 & SB295,HB132,SB295,
+Companion bills: Identical,Both chambers,A1700,A4170,HB1325 & SB376,HB1325,SB376,
+Companion bills: Identical,Both chambers,A1115,A4135,HB1327 & SB314,HB1327,SB314,
+Companion bills: Very Similar,Both chambers,A1110,A5055,HB1351 & SB108,HB1351,SB108,
+Companion bills: Very Similar,Both chambers,A1110,A5055,HB1352 & SB108,HB1352,SB108,
+Companion bills: Very Similar,Both chambers,A1700,A5055,HB1359 & SB374,HB1359,SB374,
+Companion bills: Similar,Both chambers,A1390,A5055,HB1361 & SB310,HB1361,SB310,
+Companion bills: Similar,Both chambers,A1365,A5055,HB1361 & SB310,HB1361,SB310,
+Companion bills: Very Similar,Both chambers,A1700,A5055,HB1363 & SB46,HB1363,SB46,
+Duplicate bills,House,A2835,A4345,HB1368 & HB1374,HB1368,HB1374,
+Companion bills: Similar,Both chambers,A1335,A2835,HB1368 & SB309,HB1368,SB309,
+Companion bills: Similar,Both chambers,A1365,A2835,HB1368 & SB309,HB1368,SB309,
+Companion bills: Similar,Both chambers,A1335,A4345,HB1374 & SB309,HB1374,SB309,
+Companion bills: Similar,Both chambers,A1365,A4345,HB1374 & SB309,HB1374,SB309,
+Companion bills: Very Similar,Both chambers,A1250,A4965,HB1391 & SB487,HB1391,SB487,
+Duplicate bills,House,A2150,A3625,HB1394 & HB1450,HB1394,HB1450,
+Companion bills: Identical,Both chambers,A1110,A2150,HB1394 & SB120,HB1394,SB120,
+Companion bills: Similar,Both chambers,A1110,A4285,HB141 & SB109,HB141,SB109,
+Companion bills: Similar,Both chambers,A1315,A4285,HB141 & SB229,HB141,SB229,
+Companion bills: Similar,Both chambers,A1365,A4285,HB141 & SB229,HB141,SB229,
+Companion bills: Similar,Both chambers,A1335,A4285,HB141 & SB229,HB141,SB229,
+Companion bills: Similar,Both chambers,A1110,A4285,HB141 & SB229,HB141,SB229,
+Companion bills: Similar,Both chambers,A1390,A4285,HB141 & SB229,HB141,SB229,
+Companion bills: Similar,Both chambers,A1700,A4285,HB141 & SB31,HB141,SB31,
+Companion bills: Identical,Both chambers,A1365,A4765,HB1425 & SB241,HB1425,SB241,
+Companion bills: Identical,Both chambers,A1315,A4765,HB1425 & SB241,HB1425,SB241,
+Companion bills: Identical,Both chambers,A1335,A4765,HB1425 & SB241,HB1425,SB241,
+Companion bills: Identical,Both chambers,A1390,A4765,HB1425 & SB241,HB1425,SB241,
+Companion bills: Identical,Both chambers,A1315,A3310,HB1431 & SB231,HB1431,SB231,
+Companion bills: Identical,Both chambers,A1365,A3310,HB1431 & SB231,HB1431,SB231,
+Companion bills: Identical,Both chambers,A1335,A3310,HB1431 & SB231,HB1431,SB231,
+Companion bills: Identical,Both chambers,A1110,A3310,HB1431 & SB231,HB1431,SB231,
+Companion bills: Identical,Both chambers,A1110,A3625,HB1450 & SB120,HB1450,SB120,
+Companion bills: Identical,Both chambers,A1250,A3780,HB1457 & SB429,HB1457,SB429,
+Companion bills: Identical,Both chambers,A1365,A3335,HB1459 & SB242,HB1459,SB242,
+Companion bills: Identical,Both chambers,A1335,A3335,HB1459 & SB242,HB1459,SB242,
+Companion bills: Identical,Both chambers,A1110,A3335,HB1459 & SB242,HB1459,SB242,
+Companion bills: Identical,Both chambers,A1390,A3335,HB1459 & SB242,HB1459,SB242,
+Companion bills: Identical,Both chambers,A1110,A2645,HB1482 & SB135,HB1482,SB135,
+Companion bills: Similar,Both chambers,A1380,A4415,HB1483 & SB186,HB1483,SB186,
+Duplicate bills,House,A3595,A4785,HB1486 & HB358,HB1486,HB358,
+Companion bills: Identical,Both chambers,A1110,A4785,HB1486 & SB125,HB1486,SB125,
+Companion bills: Identical,Both chambers,A1365,A4930,HB1503 & SB372,HB1503,SB372,
+Companion bills: Very Similar,Both chambers,A1390,A2060,HB155 & SB254,HB155,SB254,
+Companion bills: Very Similar,Both chambers,A1365,A2060,HB155 & SB254,HB155,SB254,
+Companion bills: Identical,Both chambers,A1365,A4785,HB159 & SB363,HB159,SB363,
+Companion bills: Identical,Both chambers,A1700,A3985,HB162 & SB79,HB162,SB79,
+Duplicate bills,House,A2835,A4265,HB167 & HB408,HB167,HB408,
+Duplicate bills,House,A2835,A4065,HB167 & HB681,HB167,HB681,
+Companion bills: Similar,Both chambers,A1260,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1315,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1405,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1055,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1010,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1445,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1195,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1380,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1050,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1385,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1250,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1135,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1345,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1105,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1395,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1355,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1425,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1285,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1045,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1025,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1375,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1625,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1700,A2835,HB167 & SB293,HB167,SB293,
+Companion bills: Similar,Both chambers,A1335,A3850,HB173 & SB327,HB173,SB327,
+Companion bills: Similar,Both chambers,A1110,A3850,HB173 & SB327,HB173,SB327,
+Companion bills: Very Similar,Both chambers,A1110,A3335,HB174 & SB110,HB174,SB110,
+Companion bills: Similar,Both chambers,A1045,A4265,HB189 & SB263,HB189,SB263,
+Companion bills: Identical,Both chambers,A1330,A4000,HB201 & SB281,HB201,SB281,
+Companion bills: Identical,Both chambers,A1110,A3445,HB224 & SB138,HB224,SB138,
+Companion bills: Identical,Both chambers,A1050,A4755,HB231 & SB187,HB231,SB187,
+Companion bills: Identical,Both chambers,A1285,A4755,HB231 & SB187,HB231,SB187,
+Companion bills: Identical,Both chambers,A1110,A3595,HB234 & SB108,HB234,SB108,
+Companion bills: Similar,Both chambers,A1330,A4000,HB241 & SB274,HB241,SB274,
+Companion bills: Identical,Both chambers,A1700,A2410,HB243 & SB90,HB243,SB90,
+Companion bills: Very Similar,Both chambers,A1335,A2835,HB246 & SB295,HB246,SB295,
+Companion bills: Identical,Both chambers,A1700,A4150,HB249 & SB75,HB249,SB75,
+Companion bills: Identical,Both chambers,A1110,A2410,HB267 & SB132,HB267,SB132,
+Companion bills: Identical,Both chambers,A1700,A3045,HB269 & SB66,HB269,SB66,
+Companion bills: Identical,Both chambers,A1110,A3595,HB304 & SB103,HB304,SB103,
+Companion bills: Identical,Both chambers,A1315,A3595,HB304 & SB103,HB304,SB103,
+Companion bills: Identical,Both chambers,A1365,A3595,HB304 & SB103,HB304,SB103,
+Companion bills: Identical,Both chambers,A1335,A3595,HB304 & SB103,HB304,SB103,
+Companion bills: Identical,Both chambers,A1390,A3595,HB304 & SB103,HB304,SB103,
+Companion bills: Identical,Both chambers,A1365,A4150,HB335 & SB360,HB335,SB360,
+Companion bills: Identical,Both chambers,A1110,A2410,HB339 & SB149,HB339,SB149,
+Companion bills: Identical,Both chambers,A1330,A3985,HB342 & SB277,HB342,SB277,
+Companion bills: Identical,Both chambers,A1050,A4265,HB353 & SB190,HB353,SB190,
+Companion bills: Identical,Both chambers,A1110,A3595,HB358 & SB125,HB358,SB125,
+Companion bills: Identical,Both chambers,A1700,A3595,HB360 & SB37,HB360,SB37,
+Duplicate bills,House,A3595,A3850,HB362 & HB369,HB362,HB369,
+Companion bills: Identical,Both chambers,A1700,A2475,HB370 & SB416,HB370,SB416,
+Companion bills: Similar,Both chambers,A1390,A3595,HB376 & SB310,HB376,SB310,
+Companion bills: Similar,Both chambers,A1365,A3595,HB376 & SB310,HB376,SB310,
+Duplicate bills,House,A2475,A4535,HB377 & HB422,HB377,HB422,
+Companion bills: Identical,Both chambers,A1110,A4285,HB386 & SB336,HB386,SB336,
+Companion bills: Identical,Both chambers,A1250,A2475,HB395 & SB428,HB395,SB428,
+Companion bills: Identical,Both chambers,A1390,A3780,HB404 & SB254,HB404,SB254,
+Companion bills: Identical,Both chambers,A1365,A3780,HB404 & SB254,HB404,SB254,
+Duplicate bills,House,A4065,A4265,HB408 & HB681,HB408,HB681,
+Companion bills: Similar,Both chambers,A1260,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1315,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1405,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1055,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1010,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1445,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1195,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1380,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1050,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1385,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1250,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1135,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1345,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1105,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1395,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1355,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1425,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1285,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1045,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1025,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1375,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1625,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Similar,Both chambers,A1700,A4265,HB408 & SB293,HB408,SB293,
+Companion bills: Identical,Both chambers,A1250,A4290,HB429 & SB431,HB429,SB431,
+Companion bills: Identical,Both chambers,A1380,A3655,HB445 & SB329,HB445,SB329,
+Companion bills: Identical,Both chambers,A1115,A4495,HB450 & SB350,HB450,SB350,
+Companion bills: Identical,Both chambers,A1380,A4415,HB453 & SB186,HB453,SB186,
+Companion bills: Identical,Both chambers,A1700,A3595,HB455 & SB94,HB455,SB94,
+Companion bills: Identical,Both chambers,A1110,A4495,HB469 & SB117,HB469,SB117,
+Companion bills: Identical,Both chambers,A1390,A3780,HB471 & SB250,HB471,SB250,
+Companion bills: Identical,Both chambers,A1365,A3780,HB471 & SB250,HB471,SB250,
+Companion bills: Identical,Both chambers,A1110,A3780,HB485 & SB128,HB485,SB128,
+Companion bills: Identical,Both chambers,A1330,A2410,HB495 & SB284,HB495,SB284,
+Companion bills: Identical,Both chambers,A1330,A2410,HB520 & SB283,HB520,SB283,
+Companion bills: Identical,Both chambers,A1285,A4285,HB524 & SB249,HB524,SB249,
+Companion bills: Similar,Both chambers,A1115,A3850,HB545 & SB409,HB545,SB409,
+Companion bills: Identical,Both chambers,A1195,A3655,HB563 & SB298,HB563,SB298,
+Duplicate bills,House,A4095,A4115,HB639 & HB671,HB639,HB671,
+Companion bills: Similar,Both chambers,A1700,A4115,HB639 & SB46,HB639,SB46,
+Companion bills: Identical,Both chambers,A1110,A2410,HB646 & SB106,HB646,SB106,
+Companion bills: Identical,Both chambers,A1110,A4275,HB652 & SB111,HB652,SB111,
+Companion bills: Identical,Both chambers,A1700,A3850,HB655 & SB60,HB655,SB60,
+Companion bills: Identical,Both chambers,A1110,A4170,HB656 & SB105,HB656,SB105,
+Companion bills: Identical,Both chambers,A1700,A3850,HB668 & SB463,HB668,SB463,
+Companion bills: Similar,Both chambers,A1700,A4095,HB671 & SB46,HB671,SB46,
+Companion bills: Identical,Both chambers,A1700,A3850,HB673 & SB417,HB673,SB417,
+Companion bills: Similar,Both chambers,A1260,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1315,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1405,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1055,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1010,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1445,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1195,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1380,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1050,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1385,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1250,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1135,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1345,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1105,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1395,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1355,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1425,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1285,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1045,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1025,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1375,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1625,A4065,HB681 & SB293,HB681,SB293,
+Companion bills: Similar,Both chambers,A1700,A4065,HB681 & SB293,HB681,SB293,
+Duplicate bills,House,A3040,A4065,HB685 & HB723,HB685,HB723,
+Companion bills: Similar,Both chambers,A1390,A4065,HB685 & SB310,HB685,SB310,
+Companion bills: Similar,Both chambers,A1365,A4065,HB685 & SB310,HB685,SB310,
+Companion bills: Similar,Both chambers,A1390,A3040,HB723 & SB310,HB723,SB310,
+Companion bills: Similar,Both chambers,A1365,A3040,HB723 & SB310,HB723,SB310,
+Companion bills: Very Similar,Both chambers,A1625,A4910,HB735 & SB294,HB735,SB294,
+Companion bills: Very Similar,Both chambers,A1315,A4910,HB735 & SB294,HB735,SB294,
+Companion bills: Very Similar,Both chambers,A1330,A4910,HB735 & SB294,HB735,SB294,
+Companion bills: Very Similar,Both chambers,A1365,A4910,HB735 & SB294,HB735,SB294,
+Companion bills: Very Similar,Both chambers,A1335,A4910,HB735 & SB294,HB735,SB294,
+Companion bills: Very Similar,Both chambers,A1250,A4910,HB735 & SB294,HB735,SB294,
+Companion bills: Very Similar,Both chambers,A1110,A4910,HB735 & SB294,HB735,SB294,
+Companion bills: Very Similar,Both chambers,A1115,A4910,HB735 & SB294,HB735,SB294,
+Companion bills: Very Similar,Both chambers,A1390,A4910,HB735 & SB294,HB735,SB294,
+Companion bills: Very Similar,Both chambers,A1700,A4910,HB735 & SB294,HB735,SB294,
+Companion bills: Identical,Both chambers,A1110,A3950,HB740 & SB337,HB740,SB337,
+Companion bills: Identical,Both chambers,A1110,A3950,HB757 & SB150,HB757,SB150,
+Companion bills: Identical,Both chambers,A1700,A3710,HB768 & SB47,HB768,SB47,
+Companion bills: Identical,Both chambers,A1700,A3710,HB769 & SB44,HB769,SB44,
+Companion bills: Identical,Both chambers,A1045,A4075,HB770 & SB262,HB770,SB262,
+Companion bills: Identical,Both chambers,A1365,A3710,HB774 & SB373,HB774,SB373,
+Companion bills: Similar,Both chambers,A1110,A5055,HB775 & SB101,HB775,SB101,
+Companion bills: Similar,Both chambers,A1315,A5055,HB775 & SB101,HB775,SB101,
+Companion bills: Similar,Both chambers,A1365,A5055,HB775 & SB101,HB775,SB101,
+Companion bills: Similar,Both chambers,A1335,A5055,HB775 & SB101,HB775,SB101,
+Companion bills: Similar,Both chambers,A1390,A5055,HB775 & SB101,HB775,SB101,
+Companion bills: Similar,Both chambers,A1110,A2040,HB799 & SB101,HB799,SB101,
+Companion bills: Similar,Both chambers,A1315,A2040,HB799 & SB101,HB799,SB101,
+Companion bills: Similar,Both chambers,A1365,A2040,HB799 & SB101,HB799,SB101,
+Companion bills: Similar,Both chambers,A1335,A2040,HB799 & SB101,HB799,SB101,
+Companion bills: Similar,Both chambers,A1390,A2040,HB799 & SB101,HB799,SB101,
+Companion bills: Identical,Both chambers,A1110,A2040,HB813 & SB100,HB813,SB100,
+Companion bills: Identical,Both chambers,A1380,A2385,HB850 & SB169,HB850,SB169,
+Companion bills: Very Similar,Both chambers,A1110,A2150,HB855 & SB109,HB855,SB109,
+Companion bills: Identical,Both chambers,A1700,A2150,HB855 & SB31,HB855,SB31,
+Duplicate bills,House,A2150,A4765,HB856 & HB972,HB856,HB972,
+Companion bills: Very Similar,Both chambers,A1335,A2150,HB856 & SB295,HB856,SB295,
+Companion bills: Similar,Both chambers,A1335,A2150,HB857 & SB327,HB857,SB327,
+Companion bills: Similar,Both chambers,A1110,A2150,HB857 & SB327,HB857,SB327,
+Companion bills: Identical,Both chambers,A1700,A2340,HB889 & SB40,HB889,SB40,
+Duplicate bills,House,A3335,A4495,HB935 & HB966,HB935,HB966,
+Companion bills: Identical,Both chambers,A1700,A4255,HB937 & SB92,HB937,SB92,
+Companion bills: Similar,Both chambers,A1110,A4925,HB950 & SB156,HB950,SB156,
+Companion bills: Similar,Both chambers,A1390,A4925,HB950 & SB255,HB950,SB255,
+Companion bills: Similar,Both chambers,A1365,A4925,HB950 & SB255,HB950,SB255,
+Companion bills: Similar,Both chambers,A1700,A4925,HB962 & SB89,HB962,SB89,
+Companion bills: Very Similar,Both chambers,A1335,A4765,HB972 & SB295,HB972,SB295,
+Companion bills: Identical,Both chambers,A1115,A4765,HB973 & SB465,HB973,SB465,
+Companion bills: Very Similar,Both chambers,A1110,A5045,HB992 & SB132,HB992,SB132,
+Companion bills: Identical,Both chambers,A1285,A2995,HCR19 & SCR2,HCR19,SCR2,
+Duplicate bills,House,A3595,A4765,HJR21 & HJR70,HJR21,HJR70,
+Companion bills: Identical,Both chambers,A1700,A3595,HJR21 & SJR6,HJR21,SJR6,
+Companion bills: Identical,Both chambers,A1285,A3985,HJR25 & SJR10,HJR25,SJR10,
+Duplicate bills,House,A2360,A3850,HJR26 & HJR41,HJR26,HJR41,
+Companion bills: Identical,Both chambers,A1700,A3985,HJR27 & SJR8,HJR27,SJR8,
+Companion bills: Identical,Both chambers,A1115,A4930,HJR37 & SJR15,HJR37,SJR15,
+Companion bills: Identical,Both chambers,A1365,A4930,HJR37 & SJR15,HJR37,SJR15,
+Companion bills: Identical,Both chambers,A1195,A3655,HJR38 & SJR14,HJR38,SJR14,
+Companion bills: Identical,Both chambers,A1700,A4765,HJR70 & SJR6,HJR70,SJR6,
+Companion bills: Very Similar,Both chambers,A1700,A3110,HJR73 & SJR6,HJR73,SJR6,
+Duplicate bills,Senate,A1110,A1390,SB156 & SB255,SB156,SB255,
+Duplicate bills,Senate,A1110,A1365,SB156 & SB255,SB156,SB255,

@@ -1,0 +1,182 @@
+member_code,chamber,district,name,party,new,hometown,vote_share,margin,seat_safety,seated,note,bills_as_lead_author,bills_as_any_author,in_author_index,in_network
+A5070,House,1,Chris Spencer,Republican,Yes,,71.56,43.13,Safe,Yes,,6,6,Yes,Yes
+A4670,House,2,Brent Money,Republican,No,Greenville / Hunt,75.57,51.13,Safe,Yes,,9,9,Yes,Yes
+A5050,House,3,Kristen Plaisance,Republican,Yes,,67.08,34.16,Safe,Yes,,0,0,Yes,Yes
+A3695,House,4,Keith Bell,Republican,No,Forney / Kaufman,57.51,15.02,Fairly safe,Yes,,2,2,Yes,Yes
+A3505,House,5,Cole Hefner,Republican,No,Mount Pleasant / Titus,76.95,53.91,Safe,Yes,,0,0,Yes,Yes
+A4395,House,6,Daniel Alders,Republican,No,Tyler / Smith,64.21,28.41,Safe,Yes,,2,2,Yes,Yes
+A3515,House,7,Jay Dean,Republican,No,Longview / Gregg,67.31,34.61,Safe,Yes,,1,1,Yes,Yes
+A3580,House,8,Cody Harris,Republican,No,Palestine / Anderson,74.65,49.29,Safe,Yes,,2,2,Yes,Yes
+A5065,House,9,Rocky Thigpen,Republican,Yes,,73.83,47.65,Safe,Yes,,0,0,Yes,Yes
+A4085,House,10,Brian Harrison,Republican,No,Midlothian / Ellis,54.33,8.67,Close,Yes,,45,45,Yes,Yes
+A4755,House,11,Joanne Shofner,Republican,No,Nacogdoches / Nacogdoches,70.76,41.51,Safe,Yes,,15,15,Yes,Yes
+A4795,House,12,Trey Wharton,Republican,No,Huntsville / Walker,70.23,40.45,Safe,Yes,,8,8,Yes,Yes
+A4340,House,13,Angelia Orr,Republican,No,Itasca / Hill,68.44,36.88,Safe,Yes,,0,0,Yes,Yes
+A5090,House,14,Janet Dudding,Democrat,Yes,,49,0.49,Very close,Yes,,0,0,Yes,Yes
+A4805,House,15,Brad Bailey,Republican,Yes,,56.84,16.82,Fairly safe,Yes,,0,0,Yes,Yes
+A2900,House,16,Will Metcalf,Republican,No,Montgomery / Montgomery,71.33,42.66,Safe,Yes,,7,7,Yes,Yes
+A4195,House,17,Stan Gerdes,Republican,No,Smithville / Bastrop,56.02,12.03,Fairly safe,Yes,,5,5,Yes,Yes
+A4535,House,18,Janis Holt,Republican,No,Silsbee / Hardin,72.17,44.35,Safe,Yes,,17,17,Yes,Yes
+A4385,House,19,Ellen Troxclair,Republican,No,Lakeway / Travis,68.08,36.16,Safe,Yes,,5,5,Yes,Yes
+A3525,House,20,Terry M. Wilson,Republican,No,Georgetown / Williamson,52.18,4.36,Very close,Yes,,9,9,Yes,Yes
+A4830,House,21,Ray Callas,Republican,Yes,,72.48,44.97,Safe,Yes,,0,0,Yes,Yes
+A4255,House,22,Christian Manuel,Democrat,No,Port Arthur / Jefferson,100,100,Unopposed,Yes,,5,5,Yes,Yes
+A4290,House,23,Terri Leo Wilson,Republican,No,Galveston / Galveston,56.02,12.04,Fairly safe,Yes,,23,23,Yes,Yes
+A2875,House,24,Greg Bonnen,Republican,No,Friendswood / Galveston,61.54,23.08,Safe,Yes,,0,0,Yes,Yes
+A4065,House,25,Cody Vasut,Republican,No,Angleton / Brazoria,50.83,1.66,Very close,Yes,,31,31,Yes,Yes
+A4675,House,26,Matt Morgan,Republican,No,Richmond / Fort Bend,50.07,0.15,Very close,Yes,,5,5,Yes,Yes
+A2040,House,27,Ron Reynolds,Democrat,No,Missouri City / Fort Bend,76.23,52.47,Safe,Yes,,27,27,Yes,Yes
+A4895,House,28,Sandy Ibanez,Democrat,Yes,,50.9,1.8,Very close,Yes,,0,0,Yes,Yes
+A4405,House,29,Jeff Barry,Republican,No,Pearland / Brazoria,50.86,1.72,Very close,Yes,,8,8,Yes,Yes
+A4620,House,30,AJ Louderback,Republican,No,Victoria / Victoria,71.62,43.24,Safe,Yes,,8,8,Yes,Yes
+A3045,House,31,Ryan Guillen,Republican,No,Rio Grande City / Starr,61.98,23.97,Safe,Yes,,22,22,Yes,Yes
+A3365,House,32,Todd Hunter,Republican,No,Corpus Christi / Nueces,60.35,20.7,Safe,Yes,,0,0,Yes,Yes
+A4715,House,33,Katrina Pierson,Republican,No,Rockwall / Rockwall,55.33,10.65,Fairly safe,Yes,,8,8,Yes,Yes
+A4885,House,34,Stephanie Guerrero Sáenz,Democrat,Yes,,55.58,11.16,Fairly safe,Yes,,0,0,Yes,Yes
+A2485,House,35,Oscar Longoria,Democrat,No,Mission / Hidalgo,75,50.01,Safe,Yes,,0,0,Yes,Yes
+A2060,House,36,"Sergio Muñoz, Jr.",Democrat,No,Mission / Hidalgo,100,100,Unopposed,Yes,,5,5,Yes,Yes
+A4965,House,37,"Oziel Ochoa, Jr.",Democrat,Yes,,57.99,15.98,Fairly safe,Yes,,8,8,Yes,Yes
+A4095,House,38,Erin Gámez,Democrat,No,Brownsville / Cameron,75.08,50.17,Safe,Yes,,13,13,Yes,Yes
+A3780,House,39,Armando Martinez,Democrat,No,Weslaco / Hidalgo,100,100,Unopposed,Yes,,26,26,Yes,Yes
+A2340,House,40,Terry Canales,Democrat,No,Edinburg / Hidalgo,74.62,49.25,Safe,Yes,,36,36,Yes,Yes
+A5045,House,41,Julio Salinas,Democrat,Yes,,68.01,36.02,Safe,Yes,,11,11,Yes,Yes
+A4215,House,42,Richard Peña Raymond,Democrat,No,Laredo / Webb,71.28,42.56,Safe,Yes,,11,11,Yes,Yes
+A2065,House,43,J. M. Lozano,Republican,No,Kingsville / Kleberg,58.86,17.71,Fairly safe,Yes,,2,2,Yes,Yes
+A4745,House,44,Alan Schoolcraft,Republican,No,McQueeney / Guadalupe,56.65,13.3,Fairly safe,Yes,,4,4,Yes,Yes
+A3710,House,45,Erin Zwiener,Democrat,No,Driftwood / Hays,67.93,35.85,Safe,Yes,,13,13,Yes,Yes
+A3625,House,46,Sheryl Cole,Democrat,No,Austin / Travis,100,100,Unopposed,Yes,,19,19,Yes,Yes
+A5055,House,47,Pooja Sethi,Democrat,Yes,,63.38,26.75,Safe,Yes,,32,32,Yes,Yes
+A3310,House,48,Donna Howard,Democrat,No,Austin / Travis,75.93,51.87,Safe,Yes,,28,28,Yes,Yes
+A4875,House,49,Montserrat Garibay,Democrat,Yes,,89.94,79.88,Safe,Yes,,0,0,Yes,Yes
+A4925,House,50,Samantha Lopez-Resendez,Democrat,Yes,,82.26,64.51,Safe,Yes,,18,18,Yes,Yes
+A4150,House,51,Lulu Flores,Democrat,No,Austin / Travis,85.5,71.01,Safe,Yes,,16,16,Yes,Yes
+A4910,House,52,Chris Jimenez,Democrat,Yes,,53.88,7.77,Close,Yes,,3,3,Yes,Yes
+A4775,House,53,Wes Virdell,Republican,No,Brady / McCulloch,72.97,45.93,Safe,Yes,,9,9,Yes,Yes
+A3585,House,54,Brad Buckley,Republican,No,Salado / Bell,53.84,7.69,Close,Yes,,2,2,Yes,Yes
+A5095,House,55,Amelia Rabroker,Democrat,Yes,,50.37,0.73,Very close,Yes,,0,0,Yes,Yes
+A4415,House,56,Pat Curry,Republican,No,Waco / McLennan,61.01,22.02,Safe,Yes,,27,27,Yes,Yes
+A4165,House,57,Richard Hayes,Republican,No,Hickory Creek / Denton,50.62,3.62,Very close,Yes,,10,10,Yes,Yes
+A4575,House,58,Helen Kerwin,Republican,No,Glen Rose / Somervell,67.75,35.5,Safe,Yes,,12,12,Yes,Yes
+A4055,House,59,Shelby Slawson,Republican,No,Stephenville / Erath,74.67,49.34,Safe,Yes,,7,7,Yes,Yes
+A4705,House,60,Mike Olcott,Republican,No,Aledo / Parker,78.77,57.53,Safe,Yes,,7,7,Yes,Yes
+A4735,House,61,Keresa Richardson,Republican,No,McKinney / Collin,49.07,0.01,Very close,Yes,,6,6,Yes,Yes
+A4645,House,62,Shelley Luther,Republican,No,Tom Bean / Grayson,73.49,46.98,Safe,Yes,,2,2,Yes,Yes
+A5080,House,63,Denise Wooten,Democrat,Yes,,51.08,2.15,Very close,Yes,,10,10,Yes,Yes
+A4555,House,64,Andy Hopper,Republican,No,Decatur / Wise,54.49,8.97,Close,Yes,,0,0,Yes,Yes
+A4615,House,65,Mitch Little,Republican,No,Lewisville / Denton,52.98,5.96,Close,Yes,,9,9,Yes,Yes
+A2995,House,66,Matt Shaheen,Republican,No,Plano / Collin,55.34,10.68,Fairly safe,Yes,,23,23,Yes,Yes
+A2475,House,67,Jeff Leach,Republican,No,Allen / Collin,50.07,0.15,Very close,Yes,,11,11,Yes,Yes
+A4075,House,68,David Spiller,Republican,No,Jacksboro / Jack,82.78,65.56,Safe,Yes,,3,3,Yes,Yes
+A2385,House,69,James B. Frank,Republican,No,Wichita Falls / Wichita,71.75,43.5,Safe,Yes,,1,1,Yes,Yes
+A4345,House,70,Mihaela Plesa,Democrat,No,Dallas / Collin,58.36,16.72,Fairly safe,Yes,,26,26,Yes,Yes
+A4890,House,71,Jay Hardaway,Republican,Yes,,73.65,47.3,Safe,Yes,,0,0,Yes,Yes
+A2645,House,72,Drew Darby,Republican,No,San Angelo / Tom Green,73.09,46.17,Safe,Yes,,8,8,Yes,Yes
+A4265,House,73,Carrie Isaac,Republican,No,Wimberley / Hays,65.08,30.15,Safe,Yes,,18,18,Yes,Yes
+A4000,House,74,Eddie Morales,Democrat,No,Eagle Pass / Maverick,64.64,29.28,Safe,Yes,,14,14,Yes,Yes
+A2410,House,75,Mary E. González,Democrat,No,San Elizario / El Paso,100,100,Unopposed,Yes,,47,47,Yes,Yes
+A4285,House,76,Suleman Lalani,Democrat,No,Sugar Land / Fort Bend,66.21,32.41,Safe,Yes,,79,79,Yes,Yes
+A4710,House,77,Vincent Perez,Democrat,No,El Paso / El Paso,79.38,58.75,Safe,Yes,,15,15,Yes,Yes
+A3850,House,78,Joe Moody,Democrat,No,El Paso / El Paso,100,100,Unopposed,Yes,,42,42,Yes,Yes
+A4015,House,79,Claudia Ordaz,Democrat,No,El Paso / El Paso,71.72,43.45,Safe,Yes,,9,9,Yes,Yes
+A4845,House,80,Cecilia Castellano,Democrat,Yes,,52.8,5.59,Close,Yes,,3,3,Yes,Yes
+A3040,House,81,Brooks Landgraf,Republican,No,Odessa / Ector,67.49,34.98,Safe,Yes,,35,35,Yes,Yes
+A2610,House,82,Tom Craddick,Republican,No,Midland / Midland,73.37,46.74,Safe,Yes,,10,10,Yes,Yes
+A3055,House,83,Dustin Burrows,Republican,No,Lubbock / Lubbock,73.48,46.96,Safe,Yes,,0,0,Yes,Yes
+A4360,House,84,Carl Tepper,Republican,No,Lubbock / Lubbock,53.2,6.39,Close,Yes,,17,17,Yes,Yes
+A4880,House,85,Dennis Geesaman,Republican,Yes,,63.84,27.69,Safe,Yes,,0,0,Yes,Yes
+A4905,House,86,Holly Jeffreys,Republican,Yes,,75.74,51.48,Safe,Yes,,0,0,Yes,Yes
+A4480,House,87,Caroline Fairly,Republican,No,Amarillo / Potter,69.96,39.92,Safe,Yes,,0,0,Yes,Yes
+A2455,House,88,Ken King,Republican,No,Canadian / Hemphill,78.04,56.07,Safe,Yes,,3,3,Yes,Yes
+A4840,House,89,Angie Carraway,Democrat,Yes,,50.83,1.66,Very close,Yes,,3,3,Yes,Yes
+A3060,House,90,"Ramon Romero, Jr.",Democrat,No,Fort Worth / Tarrant,100,100,Unopposed,Yes,,0,0,Yes,Yes
+A4643,House,91,David Lowe,Republican,No,North Richland Hills / Tarrant,52.63,5.27,Close,Yes,,1,1,Yes,Yes
+A4115,House,92,Salman Bhojani,Democrat,No,Euless / Tarrant,66.96,33.91,Safe,Yes,,44,44,Yes,Yes
+A4920,House,93,Ericka Lomick,Democrat,Yes,,50.55,1.09,Very close,No: winner ruled ineligible,"Won the 3 Nov 2026 election. On 4 Dec 2026 Secretary of State Robert Howden ruled her ineligible to serve because of a prior felony conviction (a 2011 mortgage-fraud guilty plea), after a petition by Republican Alan Blaylock, who lost to her; Fox 4 (4 Dec 2026) reports the Texas Supreme Court held the Secretary had that power. The LRL lists her as 'elected but never sworn' and leaves her out of its totals. A new election is expected; none had been called when this sheet was built.",0,0,No,No
+A4955,House,94,Katie O'Brien Duzan,Democrat,Yes,,52.49,4.98,Very close,Yes,,1,1,Yes,Yes
+A2360,House,95,Nicole Collier,Democrat,No,Fort Worth / Tarrant,100,100,Unopposed,Yes,,16,16,Yes,Yes
+A5075,House,96,Ebony Turner,Democrat,Yes,,52.74,5.48,Close,Yes,,1,1,Yes,Yes
+A4935,House,97,Beth McLaughlin,Democrat,Yes,,50.91,1.81,Very close,Yes,,0,0,Yes,Yes
+A4945,House,98,Armin Mizani,Republican,Yes,,59.89,19.78,Fairly safe,Yes,,15,15,Yes,Yes
+A2945,House,99,Charlie Geren,Republican,No,Fort Worth / Tarrant,52.9,5.81,Close,Yes,,2,2,Yes,Yes
+A4275,House,100,Venton Jones,Democrat,No,Dallas / Dallas,87.58,75.16,Safe,Yes,,16,16,Yes,Yes
+A4870,House,101,Junior Ezeonu,Democrat,Yes,,100,100,Unopposed,Yes,,5,5,Yes,Yes
+A3735,House,102,Ana-María Rodríguez Ramos,Democrat,No,Richardson / Dallas,68.87,37.73,Safe,Yes,,2,2,Yes,Yes
+A2150,House,103,Rafael Anchía,Democrat,No,Dallas / Dallas,77.76,55.52,Safe,Yes,,17,17,Yes,Yes
+A3335,House,104,Jessica González,Democrat,No,Dallas / Dallas,100,100,Unopposed,Yes,,11,11,Yes,Yes
+A3455,House,105,"Thresa ""Terry"" Meza",Democrat,No,Irving / Dallas,100,100,Unopposed,Yes,,0,0,Yes,Yes
+A3655,House,106,Jared Patterson,Republican,No,Frisco / Denton,51.5,3,Very close,Yes,,10,10,Yes,Yes
+A4485,House,107,Linda Garcia,Democrat,No,Mesquite / Dallas,100,100,Unopposed,Yes,,7,7,Yes,Yes
+A3075,House,108,Morgan Meyer,Republican,No,Dallas / Dallas,56.04,12.09,Fairly safe,Yes,,0,0,Yes,Yes
+A4465,House,109,Aicha Davis,Democrat,No,DeSoto / Dallas,83.93,67.85,Safe,Yes,,3,3,Yes,Yes
+A2555,House,110,Toni Rose,Democrat,No,Dallas / Dallas,100,100,Unopposed,Yes,,10,10,Yes,Yes
+A2625,House,111,Yvonne Davis,Democrat,No,Dallas / Dallas,100,100,Unopposed,Yes,,0,0,Yes,Yes
+A5105,House,112,Zach Herbert,Democrat,Yes,,53.57,7.14,Close,Yes,,7,7,Yes,Yes
+A3565,House,113,Rhetta Bowers,Democrat,No,Rowlett / Dallas,67.32,34.64,Safe,Yes,,16,16,Yes,Yes
+A4120,House,114,John Bryant,Democrat,No,Dallas / Dallas,70.25,40.5,Safe,Yes,,0,0,Yes,Yes
+A4495,House,115,Cassandra Garcia Hernandez,Democrat,No,Farmers Branch / Dallas,64.51,29.02,Safe,Yes,,19,19,Yes,Yes
+A2835,House,116,Trey Martinez Fischer,Democrat,No,San Antonio / Bexar,75.82,51.64,Safe,Yes,,9,9,Yes,Yes
+A2365,House,117,Philip Cortez,Democrat,No,San Antonio / Bexar,69.3,38.59,Safe,Yes,,14,14,Yes,Yes
+A4835,House,118,Kristian Carranza,Democrat,Yes,,61.68,23.36,Safe,Yes,,0,0,Yes,Yes
+A3950,House,119,Liz Campos,Democrat,No,San Antonio / Bexar,72.13,44.26,Safe,Yes,,24,24,Yes,Yes
+A3445,House,120,Barbara Gervin-Hawkins,Democrat,No,San Antonio / Bexar,100,100,Unopposed,Yes,,45,45,Yes,Yes
+A4860,House,121,Zack Dunn,Democrat,Yes,,54.11,8.21,Close,Yes,,0,0,Yes,Yes
+A4145,House,122,Mark Dorazio,Republican,No,San Antonio / Bexar,50.88,1.76,Very close,Yes,,5,5,Yes,Yes
+A3110,House,123,Diego Bernal,Democrat,No,San Antonio / Bexar,100,100,Unopposed,Yes,,22,22,Yes,Yes
+A4170,House,124,Josey Garcia,Democrat,No,San Antonio / Bexar,73.1,46.27,Safe,Yes,,20,20,Yes,Yes
+A4975,House,125,Adrian Reyna,Democrat,Yes,,67.56,35.11,Safe,Yes,,0,0,Yes,Yes
+A4815,House,126,Stefanie Bord,Democrat,Yes,,50.21,0.43,Very close,Yes,,0,0,Yes,Yes
+A5085,House,127,Michelle Williams,Democrat,Yes,,51.18,2.35,Very close,Yes,,0,0,Yes,Yes
+A4825,House,128,Tom Butler,Republican,Yes,,57.19,14.39,Fairly safe,Yes,,0,0,Yes,Yes
+A5100,House,129,Scott Bowen,Republican,Yes,,50.55,1.1,Very close,Yes,,0,0,Yes,Yes
+A3535,House,130,Tom Oliverson,Republican,No,Cypress / Harris,58.56,17.12,Fairly safe,Yes,,11,11,Yes,Yes
+A4855,House,131,Staci Childs,Democrat,Yes,,85.39,70.78,Safe,Yes,,4,4,Yes,Yes
+A4940,House,132,Sara McGee,Democrat,Yes,,53.81,7.61,Close,Yes,,4,4,Yes,Yes
+A4135,House,133,Mano DeAyala,Republican,No,Houston / Harris,53.08,6.16,Close,Yes,,3,3,Yes,Yes
+A3985,House,134,Ann Johnson,Democrat,No,Houston / Harris,66.84,33.69,Safe,Yes,,8,8,Yes,Yes
+A4865,House,135,Odus Evbagharu,Democrat,Yes,,67.36,34.71,Safe,Yes,,2,2,Yes,Yes
+A3595,House,136,John Bucy III,Democrat,No,Austin / Williamson,70.09,40.17,Safe,Yes,,60,60,Yes,Yes
+A2865,House,137,Gene Wu,Democrat,No,Houston / Harris,70.34,40.69,Safe,Yes,,0,0,Yes,Yes
+A5060,House,138,Tyler Smith,Democrat,Yes,,51.93,3.86,Very close,Yes,,2,2,Yes,Yes
+A4785,House,139,Charlene Ward Johnson,Democrat,No,Houston / Harris,78.27,56.55,Safe,Yes,,33,33,Yes,Yes
+A4930,House,140,Armando Walle,Democrat,No,Houston / Harris,81.22,62.44,Safe,Yes,,18,18,Yes,Yes
+A4630,House,141,Senfronia Thompson,Democrat,No,Houston / Harris,86.93,73.87,Safe,Yes,,0,0,Yes,Yes
+A2650,House,142,"Harold V. Dutton, Jr.",Democrat,No,Houston / Harris,80.91,61.82,Safe,Yes,,1,1,Yes,Yes
+A3155,House,143,Ana Hernandez,Democrat,No,Houston / Harris,77.78,55.56,Safe,Yes,,14,14,Yes,Yes
+A2535,House,144,Mary Ann Perez,Democrat,No,Houston / Harris,70.27,40.54,Safe,Yes,,2,2,Yes,Yes
+A3910,House,145,Christina Morales,Democrat,No,Houston / Harris,77.57,55.14,Safe,Yes,,1,1,Yes,Yes
+A4765,House,146,Lauren Simmons,Democrat,No,Houston / Harris,83.07,66.14,Safe,Yes,,14,14,Yes,Yes
+A4105,House,147,Jolanda Jones,Democrat,No,Houston / Harris,84.29,68.57,Safe,Yes,,6,6,Yes,Yes
+A4035,House,148,Penny Morales Shaw,Democrat,No,Houston / Harris,67.71,35.41,Safe,Yes,,2,2,Yes,Yes
+A4820,House,149,Darlene Breaux,Democrat,Yes,,68.52,37.04,Safe,Yes,,5,5,Yes,Yes
+A4915,House,150,A'Yonna Kellum,Democrat,Yes,,50.61,1.23,Very close,Yes,,0,0,Yes,Yes
+A1135,Senate,1,Bryan Hughes,Republican,No,Mineola / Wood,71.59,43.19,Safe,Yes,,0,2,Yes,Yes
+A1050,Senate,2,Bob Hall,Republican,No,Edgewood / Van Zandt,51.36,2.71,Very close,Yes,,62,65,Yes,Yes
+A1405,Senate,3,Trent Ashby,Republican,No,Lufkin / Angelina,69.46,38.91,Safe,Yes,,0,1,Yes,Yes
+A1395,Senate,4,Brett Ligon,Republican,No,Montgomery / Montgomery,58.28,16.56,Fairly safe,Yes,"Seated during the 89th Legislature after a special election, so not counted as new.",0,2,Yes,Yes
+A1025,Senate,5,Charles Schwertner,Republican,No,Georgetown / Williamson,53.32,6.64,Close,Yes,,0,1,Yes,Yes
+A1315,Senate,6,Carol Alvarado,Democrat,No,Houston / Harris,63.01,26.03,Safe,Yes,,10,20,Yes,Yes
+A1055,Senate,7,Paul Bettencourt,Republican,No,Houston / Harris,63.41,26.83,Safe,Yes,,0,1,Yes,Yes
+A1285,Senate,8,Angela Paxton,Republican,No,McKinney / Collin,59.36,18.73,Fairly safe,Yes,,13,16,Yes,Yes
+A1390,Senate,9,Taylor Rehmet,Democrat,No,Fort Worth / Tarrant,51.28,2.56,Very close,Yes,"Seated during the 89th Legislature after the January 2026 special election, so not counted as new.",29,46,Yes,Yes
+A1345,Senate,10,Phil King,Republican,No,Weatherford / Parker,61.71,23.41,Safe,Yes,,0,1,Yes,Yes
+A1425,Senate,11,Dennis Paul,Republican,No,Houston / Harris,51.48,2.97,Very close,Yes,,0,2,Yes,Yes
+A1355,Senate,12,Tan Parker,Republican,No,Flower Mound / Denton,61.36,22.73,Safe,Yes,,0,2,Yes,Yes
+A1115,Senate,13,Borris Miles,Democrat,No,Houston / Harris,100,100,Unopposed,Yes,,69,70,Yes,Yes
+,Senate,14,Sarah Eckhardt,Democrat,No,,,,,"Yes, but expected to leave for statewide office",Elected Texas Comptroller on 3 Nov 2026 (SOS feed: 51.32%). Not on the 2026 ballot for the Senate (last elected 2024). The LRL still lists her as the SD 14 senator for the 90th; the seat opens when she takes statewide office and is filled by special election. Election figures left blank because the November workbook recorded the seat as an opening.,0,0,No,No
+A1365,Senate,15,Molly Cook,Democrat,No,Houston / Harris,61.9,23.8,Safe,Yes,,26,46,Yes,Yes
+,Senate,16,Nathan Johnson,Democrat,No,,,,,"Yes, but expected to leave for statewide office",Elected Texas Attorney General on 3 Nov 2026 (SOS feed: 52.40%). Not on the 2026 ballot for the Senate (last elected 2024). The LRL still lists him as the SD 16 senator for the 90th; the seat opens when he takes statewide office and is filled by special election. Election figures left blank because the November workbook recorded the seat as an opening.,0,0,No,No
+A1260,Senate,17,Joan Huffman,Republican,No,Houston / Harris,64.16,28.32,Safe,Yes,,2,3,Yes,Yes
+A1105,Senate,18,Lois Kolkhorst,Republican,No,Brenham / Washington,54.26,8.52,Close,Yes,,0,2,Yes,Yes
+A1335,Senate,19,Roland Gutierrez,Democrat,No,San Antonio / Bexar,64.01,28.02,Safe,Yes,,12,33,Yes,Yes
+A1250,Senate,20,Juan Hinojosa,Democrat,No,McAllen / Hidalgo,100,100,Unopposed,Yes,,23,26,Yes,Yes
+A1700,Senate,21,Judith Zaffirini,Democrat,No,Laredo / Webb,69.07,38.15,Safe,Yes,,83,85,Yes,Yes
+A1445,Senate,22,David Cook,Republican,No,Mansfield / Tarrant,55.96,11.92,Fairly safe,Yes,,0,2,Yes,Yes
+A1625,Senate,23,Royce West,Democrat,No,Dallas / Dallas,100,100,Unopposed,Yes,,35,36,Yes,Yes
+A1195,Senate,24,Pete Flores,Republican,No,Pleasanton / Atascosa,56.68,13.36,Fairly safe,Yes,,12,14,Yes,Yes
+A1010,Senate,25,Donna Campbell,Republican,No,Bulverde / Comal,63.57,27.14,Safe,Yes,,3,6,Yes,Yes
+A1110,Senate,26,José Menéndez,Democrat,No,San Antonio / Bexar,84.1,68.19,Safe,Yes,,67,80,Yes,Yes
+A1385,Senate,27,Adam Hinojosa,Republican,No,Corpus Christi / Nueces,49.38,1.08,Very close,Yes,,0,2,Yes,Yes
+A1045,Senate,28,Charles Perry,Republican,No,Lubbock / Lubbock,69.68,39.36,Safe,Yes,,21,22,Yes,Yes
+A1330,Senate,29,César Blanco,Democrat,No,El Paso / El Paso,100,100,Unopposed,Yes,,15,17,Yes,Yes
+A1380,Senate,30,Brent Hagenbuch,Republican,No,Denton / Denton,65.03,30.06,Safe,Yes,,30,35,Yes,Yes
+A1375,Senate,31,Kevin Sparks,Republican,No,Midland / Midland,73.11,46.22,Safe,Yes,,0,3,Yes,Yes

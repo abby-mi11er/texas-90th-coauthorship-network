@@ -1,0 +1,431 @@
+bill,companion_bill,companion_author_as_listed,relation
+HB101,SB31,Zaffirini,Identical
+HB101,SB109,Menéndez,Very Similar
+HB101,HB855,Anchía,Duplicate
+HB101,HB1247,Reynolds,Duplicate
+HB102,SB31,Zaffirini,Similar
+HB102,SB109,Menéndez,Similar
+HB102,SB229,Alvarado,Similar
+HB102,HB1173,"Jones, Venton",Duplicate
+HB110,SB295,Gutierrez,Very Similar
+HB110,HB132,Walle,Duplicate
+HB110,HB856,Anchía,Duplicate
+HB110,HB972,Simmons,Duplicate
+HB110,HB1051,Simmons,Duplicate
+HB111,SB273,Blanco,Identical
+HB113,SB313,Miles,Identical
+HB117,SB458,Hall,Very Similar
+HB123,SB99,Menéndez,Identical
+HB124,SB331,Paxton,Identical
+HB125,SB51,Zaffirini,Identical
+HB132,SB295,Gutierrez,Very Similar
+HB132,HB110,Rodríguez Ramos,Duplicate
+HB132,HB856,Anchía,Duplicate
+HB132,HB972,Simmons,Duplicate
+HB132,HB1051,Simmons,Duplicate
+HB141,SB31,Zaffirini,Similar
+HB141,SB109,Menéndez,Similar
+HB141,SB229,Alvarado,Similar
+HB141,HB1109,Bernal,Duplicate
+HB155,SB254,Rehmet,Very Similar
+HB159,SB363,"Cook, Molly",Identical
+HB162,SB79,Zaffirini,Identical
+HB167,SB293,Huffman,Similar
+HB167,HB408,Isaac,Duplicate
+HB167,HB681,Vasut,Duplicate
+HB173,SB327,Gutierrez,Similar
+HB174,SB110,Menéndez,Very Similar
+HB178,HB1195,"Garcia Hernandez, Cassandra",Duplicate
+HB189,SB263,Perry,Similar
+HB201,SB281,Blanco,Identical
+HB224,SB138,Menéndez,Identical
+HB231,SB187,Hall,Identical
+HB234,SB108,Menéndez,Identical
+HB241,SB274,Blanco,Similar
+HB243,SB90,Zaffirini,Identical
+HB246,SB295,Gutierrez,Very Similar
+HB249,SB75,Zaffirini,Identical
+HB267,SB132,Menéndez,Identical
+HB269,SB66,Zaffirini,Identical
+HB304,SB103,Menéndez,Identical
+HB335,SB360,"Cook, Molly",Identical
+HB339,SB149,Menéndez,Identical
+HB342,SB277,Blanco,Identical
+HB353,SB190,Hall,Identical
+HB358,SB125,Menéndez,Identical
+HB358,HB1486,Ward Johnson,Duplicate
+HB360,SB37,Zaffirini,Identical
+HB362,HB369,Moody,Duplicate
+HB369,HB362,Bucy,Duplicate
+HB370,SB416,Zaffirini,Identical
+HB376,SB310,Rehmet,Similar
+HB377,HB422,Leach,Duplicate
+HB386,SB336,Menéndez,Identical
+HB395,SB428,"Hinojosa, Juan ""Chuy""",Identical
+HB404,SB254,Rehmet,Identical
+HB404,HB1213,Hernandez,Duplicate
+HB408,SB293,Huffman,Similar
+HB408,HB167,Martinez Fischer,Duplicate
+HB408,HB681,Vasut,Duplicate
+HB422,HB377,Holt,Duplicate
+HB429,SB431,"Hinojosa, Juan ""Chuy""",Identical
+HB445,SB329,Hagenbuch,Identical
+HB450,SB350,Miles,Identical
+HB453,SB186,Hagenbuch,Identical
+HB455,SB94,Zaffirini,Identical
+HB469,SB117,Menéndez,Identical
+HB471,SB250,Rehmet,Identical
+HB485,SB128,Menéndez,Identical
+HB495,SB284,Blanco,Identical
+HB508,HB1212,Hernandez,Duplicate
+HB520,SB283,Blanco,Identical
+HB524,SB249,Paxton,Identical
+HB545,SB409,Miles,Similar
+HB563,SB298,Flores,Identical
+HB639,SB46,Zaffirini,Similar
+HB639,HB671,Gámez,Duplicate
+HB646,SB106,Menéndez,Identical
+HB646,HB1265,Reynolds,Duplicate
+HB652,SB111,Menéndez,Identical
+HB655,SB60,Zaffirini,Identical
+HB656,SB105,Menéndez,Identical
+HB668,SB463,Zaffirini,Identical
+HB671,SB46,Zaffirini,Similar
+HB671,HB639,Bhojani,Duplicate
+HB673,SB417,Zaffirini,Identical
+HB675,HB1240,Ezeonu,Duplicate
+HB681,SB293,Huffman,Similar
+HB681,HB167,Martinez Fischer,Duplicate
+HB681,HB408,Isaac,Duplicate
+HB685,SB310,Rehmet,Similar
+HB685,HB723,Landgraf,Duplicate
+HB723,SB310,Rehmet,Similar
+HB723,HB685,Vasut,Duplicate
+HB734,HB1272,Castellano,Duplicate
+HB735,SB294,West,Very Similar
+HB735,HB1081,O'Brien Duzan,Duplicate
+HB740,SB337,Menéndez,Identical
+HB757,SB150,Menéndez,Identical
+HB758,HB1095,Hayes,Duplicate
+HB758,HB1186,Wooten,Duplicate
+HB768,SB47,Zaffirini,Identical
+HB769,SB44,Zaffirini,Identical
+HB770,SB262,Perry,Identical
+HB774,SB373,"Cook, Molly",Identical
+HB775,SB101,Menéndez,Similar
+HB799,SB101,Menéndez,Similar
+HB807,HB1155,Manuel,Duplicate
+HB813,SB100,Menéndez,Identical
+HB850,SB169,Hagenbuch,Identical
+HB855,SB31,Zaffirini,Identical
+HB855,SB109,Menéndez,Very Similar
+HB855,HB101,Bucy,Duplicate
+HB855,HB1247,Reynolds,Duplicate
+HB856,SB295,Gutierrez,Very Similar
+HB856,HB110,Rodríguez Ramos,Duplicate
+HB856,HB132,Walle,Duplicate
+HB856,HB972,Simmons,Duplicate
+HB856,HB1051,Simmons,Duplicate
+HB857,SB327,Gutierrez,Similar
+HB889,SB40,Zaffirini,Identical
+HB935,HB966,"Garcia Hernandez, Cassandra",Duplicate
+HB937,SB92,Zaffirini,Identical
+HB947,HB1268,McGee,Duplicate
+HB950,SB156,Menéndez,Similar
+HB950,SB255,Rehmet,Similar
+HB962,SB89,Zaffirini,Similar
+HB966,HB935,"González, Jessica",Duplicate
+HB972,SB295,Gutierrez,Very Similar
+HB972,HB110,Rodríguez Ramos,Duplicate
+HB972,HB132,Walle,Duplicate
+HB972,HB856,Anchía,Duplicate
+HB972,HB1051,Simmons,Duplicate
+HB973,SB465,Miles,Identical
+HB973,HB1050,Simmons,Duplicate
+HB974,HB1049,Simmons,Duplicate
+HB975,HB1048,Simmons,Duplicate
+HB992,SB132,Menéndez,Very Similar
+HB1009,SB227,West,Identical
+HB1025,SB396,Campbell,Identical
+HB1040,HB1468,Troxclair,Duplicate
+HB1048,HB975,Simmons,Duplicate
+HB1049,HB974,Simmons,Duplicate
+HB1050,SB465,Miles,Identical
+HB1050,HB973,Simmons,Duplicate
+HB1051,SB295,Gutierrez,Very Similar
+HB1051,HB110,Rodríguez Ramos,Duplicate
+HB1051,HB132,Walle,Duplicate
+HB1051,HB856,Anchía,Duplicate
+HB1051,HB972,Simmons,Duplicate
+HB1059,SB164,Hagenbuch,Identical
+HB1062,SB365,"Cook, Molly",Identical
+HB1068,SB375,Gutierrez,Identical
+HB1078,SB333,Blanco,Identical
+HB1081,SB294,West,Very Similar
+HB1081,HB735,Jimenez,Duplicate
+HB1093,SB294,West,Identical
+HB1095,HB758,Evbagharu,Duplicate
+HB1095,HB1186,Wooten,Duplicate
+HB1096,SB310,Rehmet,Similar
+HB1109,SB31,Zaffirini,Similar
+HB1109,SB109,Menéndez,Similar
+HB1109,HB141,Lalani,Duplicate
+HB1110,SB31,Zaffirini,Very Similar
+HB1110,SB109,Menéndez,Identical
+HB1120,SB56,Zaffirini,Very Similar
+HB1132,SB307,Flores,Identical
+HB1139,SB293,Huffman,Very Similar
+HB1143,SB69,Zaffirini,Identical
+HB1145,SB78,Zaffirini,Identical
+HB1146,SB84,Zaffirini,Identical
+HB1152,SB68,Zaffirini,Identical
+HB1153,SB233,Alvarado,Identical
+HB1155,HB807,Reynolds,Duplicate
+HB1156,SB290,Perry,Identical
+HB1158,HB1469,Troxclair,Duplicate
+HB1173,SB31,Zaffirini,Similar
+HB1173,SB109,Menéndez,Similar
+HB1173,HB102,Bucy,Duplicate
+HB1184,HB1242,Ezeonu,Duplicate
+HB1186,HB758,Evbagharu,Duplicate
+HB1186,HB1095,Hayes,Duplicate
+HB1194,SB404,"Cook, Molly",Identical
+HB1195,HB178,Howard,Duplicate
+HB1199,SB63,Zaffirini,Identical
+HB1210,SB458,Hall,Similar
+HB1212,HB508,Martinez,Duplicate
+HB1213,SB254,Rehmet,Identical
+HB1213,HB404,Martinez,Duplicate
+HB1219,SB118,Menéndez,Identical
+HB1226,HB1244,Ezeonu,Duplicate
+HB1229,SB218,West,Very Similar
+HB1230,SB125,Menéndez,Very Similar
+HB1239,SB286,Perry,Identical
+HB1240,SB106,Menéndez,Very Similar
+HB1240,HB675,Herbert,Duplicate
+HB1241,SB295,Gutierrez,Very Similar
+HB1242,HB1184,Salinas,Duplicate
+HB1244,HB1226,Herbert,Duplicate
+HB1245,SB46,Zaffirini,Similar
+HB1247,SB31,Zaffirini,Identical
+HB1247,SB109,Menéndez,Very Similar
+HB1247,HB101,Bucy,Duplicate
+HB1247,HB855,Anchía,Duplicate
+HB1265,SB106,Menéndez,Identical
+HB1265,HB646,"González, Mary",Duplicate
+HB1268,HB947,Lopez-Resendez,Duplicate
+HB1271,SB293,Huffman,Similar
+HB1272,HB734,"Perez, Vincent",Duplicate
+HB1282,SB349,Miles,Identical
+HB1325,SB376,Zaffirini,Identical
+HB1327,SB314,Miles,Identical
+HB1347,HB1349,Sethi,Duplicate
+HB1349,HB1347,Sethi,Duplicate
+HB1351,SB108,Menéndez,Very Similar
+HB1351,HB1352,Sethi,Duplicate
+HB1352,SB108,Menéndez,Very Similar
+HB1352,HB1351,Sethi,Duplicate
+HB1359,SB374,Zaffirini,Very Similar
+HB1361,SB310,Rehmet,Similar
+HB1363,SB46,Zaffirini,Very Similar
+HB1368,SB309,Gutierrez,Similar
+HB1368,HB1374,Plesa,Duplicate
+HB1374,SB309,Gutierrez,Similar
+HB1374,HB1368,Martinez Fischer,Duplicate
+HB1391,SB487,"Hinojosa, Juan ""Chuy""",Very Similar
+HB1394,SB120,Menéndez,Identical
+HB1394,HB1450,Cole,Duplicate
+HB1425,SB241,"Cook, Molly",Identical
+HB1431,SB231,Alvarado,Identical
+HB1450,SB120,Menéndez,Identical
+HB1450,HB1394,Anchía,Duplicate
+HB1457,SB429,"Hinojosa, Juan ""Chuy""",Identical
+HB1459,SB242,"Cook, Molly",Identical
+HB1468,HB1040,Shaheen,Duplicate
+HB1469,HB1158,Leo Wilson,Duplicate
+HB1482,SB135,Menéndez,Identical
+HB1483,SB186,Hagenbuch,Similar
+HB1486,SB125,Menéndez,Identical
+HB1486,HB358,Bucy,Duplicate
+HB1503,SB372,"Cook, Molly",Identical
+HB1506,SB518,Rehmet,Identical
+HCR19,SCR2,Paxton,Identical
+HJR21,SJR6,Zaffirini,Identical
+HJR21,HJR70,Simmons,Duplicate
+HJR25,SJR10,Paxton,Identical
+HJR26,HJR41,Moody,Duplicate
+HJR27,SJR8,Zaffirini,Identical
+HJR37,SJR15,Miles,Identical
+HJR38,SJR14,Flores,Identical
+HJR41,HJR26,Collier,Duplicate
+HJR70,SJR6,Zaffirini,Identical
+HJR70,HJR21,Bucy,Duplicate
+HJR73,SJR6,Zaffirini,Very Similar
+SB31,HB101,Bucy,Identical
+SB31,HB102,Bucy,Similar
+SB31,HB141,Lalani,Similar
+SB31,HB855,Anchía,Identical
+SB31,HB1109,Bernal,Similar
+SB31,HB1110,Bernal,Very Similar
+SB31,HB1173,"Jones, Venton",Similar
+SB31,HB1247,Reynolds,Identical
+SB37,HB360,Bucy,Identical
+SB40,HB889,Canales,Identical
+SB44,HB769,Zwiener,Identical
+SB46,HB639,Bhojani,Similar
+SB46,HB671,Gámez,Similar
+SB46,HB1245,Collier,Similar
+SB46,HB1363,Sethi,Very Similar
+SB47,HB768,Zwiener,Identical
+SB51,HB125,Metcalf,Identical
+SB56,HB1120,Patterson,Very Similar
+SB60,HB655,Moody,Identical
+SB63,HB1199,Hernandez,Identical
+SB66,HB269,Guillen,Identical
+SB68,HB1152,Raymond,Identical
+SB69,HB1143,Raymond,Identical
+SB75,HB249,Flores,Identical
+SB78,HB1145,Raymond,Identical
+SB79,HB162,Johnson,Identical
+SB84,HB1146,Raymond,Identical
+SB89,HB962,Lopez-Resendez,Similar
+SB90,HB243,"González, Mary",Identical
+SB92,HB937,Manuel,Identical
+SB94,HB455,Bucy,Identical
+SB99,HB123,Martinez Fischer,Identical
+SB100,HB813,Reynolds,Identical
+SB101,HB775,Sethi,Similar
+SB101,HB799,Reynolds,Similar
+SB103,HB304,Bucy,Identical
+SB105,HB656,"Garcia, Josey",Identical
+SB106,HB646,"González, Mary",Identical
+SB106,HB1240,Ezeonu,Very Similar
+SB106,HB1265,Reynolds,Identical
+SB108,HB234,Bucy,Identical
+SB108,HB1351,Sethi,Very Similar
+SB108,HB1352,Sethi,Very Similar
+SB109,HB101,Bucy,Very Similar
+SB109,HB102,Bucy,Similar
+SB109,HB141,Lalani,Similar
+SB109,HB855,Anchía,Very Similar
+SB109,HB1109,Bernal,Similar
+SB109,HB1110,Bernal,Identical
+SB109,HB1173,"Jones, Venton",Similar
+SB109,HB1247,Reynolds,Very Similar
+SB110,HB174,"González, Jessica",Very Similar
+SB111,HB652,"Jones, Venton",Identical
+SB117,HB469,"Garcia Hernandez, Cassandra",Identical
+SB118,HB1219,Hernandez,Identical
+SB120,HB1394,Anchía,Identical
+SB120,HB1450,Cole,Identical
+SB125,HB358,Bucy,Identical
+SB125,HB1230,Collier,Very Similar
+SB125,HB1486,Ward Johnson,Identical
+SB128,HB485,Martinez,Identical
+SB132,HB267,"González, Mary",Identical
+SB132,HB992,Salinas,Very Similar
+SB135,HB1482,Darby,Identical
+SB138,HB224,Gervin-Hawkins,Identical
+SB149,HB339,"González, Mary",Identical
+SB150,HB757,Campos,Identical
+SB156,HB950,Lopez-Resendez,Similar
+SB156,SB255,Rehmet,Duplicate
+SB164,HB1059,Barry,Identical
+SB169,HB850,Frank,Identical
+SB186,HB453,Curry,Identical
+SB186,HB1483,Curry,Similar
+SB187,HB231,Shofner,Identical
+SB190,HB353,Isaac,Identical
+SB218,HB1229,Collier,Very Similar
+SB227,HB1009,Rose,Identical
+SB229,HB102,Bucy,Similar
+SB229,HB141,Lalani,Similar
+SB231,HB1431,Howard,Identical
+SB233,HB1153,Gervin-Hawkins,Identical
+SB241,HB1425,Simmons,Identical
+SB242,HB1459,"González, Jessica",Identical
+SB249,HB524,Lalani,Identical
+SB250,HB471,Martinez,Identical
+SB254,HB155,Muñoz,Very Similar
+SB254,HB404,Martinez,Identical
+SB254,HB1213,Hernandez,Identical
+SB255,HB950,Lopez-Resendez,Similar
+SB255,SB156,Menéndez,Duplicate
+SB262,HB770,Spiller,Identical
+SB263,HB189,Isaac,Similar
+SB273,HB111,"Morales, Eddie",Identical
+SB274,HB241,"Morales, Eddie",Similar
+SB277,HB342,Johnson,Identical
+SB281,HB201,"Morales, Eddie",Identical
+SB283,HB520,"González, Mary",Identical
+SB284,HB495,"González, Mary",Identical
+SB286,HB1239,King,Identical
+SB290,HB1156,Manuel,Identical
+SB293,HB167,Martinez Fischer,Similar
+SB293,HB408,Isaac,Similar
+SB293,HB681,Vasut,Similar
+SB293,HB1139,"González, Jessica",Very Similar
+SB293,HB1271,Castellano,Similar
+SB294,HB735,Jimenez,Very Similar
+SB294,HB1081,O'Brien Duzan,Very Similar
+SB294,HB1093,Lalani,Identical
+SB295,HB110,Rodríguez Ramos,Very Similar
+SB295,HB132,Walle,Very Similar
+SB295,HB246,Martinez Fischer,Very Similar
+SB295,HB856,Anchía,Very Similar
+SB295,HB972,Simmons,Very Similar
+SB295,HB1051,Simmons,Very Similar
+SB295,HB1241,Ezeonu,Very Similar
+SB298,HB563,Patterson,Identical
+SB307,HB1132,Buckley,Identical
+SB309,HB1368,Martinez Fischer,Similar
+SB309,HB1374,Plesa,Similar
+SB310,HB376,Bucy,Similar
+SB310,HB685,Vasut,Similar
+SB310,HB723,Landgraf,Similar
+SB310,HB1096,Bernal,Similar
+SB310,HB1361,Sethi,Similar
+SB313,HB113,Lalani,Identical
+SB314,HB1327,DeAyala,Identical
+SB327,HB173,Moody,Similar
+SB327,HB857,Anchía,Similar
+SB329,HB445,Patterson,Identical
+SB331,HB124,"Garcia, Linda",Identical
+SB333,HB1078,Walle,Identical
+SB336,HB386,Lalani,Identical
+SB337,HB740,Campos,Identical
+SB349,HB1282,Ward Johnson,Identical
+SB350,HB450,"Garcia Hernandez, Cassandra",Identical
+SB360,HB335,Flores,Identical
+SB363,HB159,Ward Johnson,Identical
+SB365,HB1062,Howard,Identical
+SB372,HB1503,Walle,Identical
+SB373,HB774,Zwiener,Identical
+SB374,HB1359,Sethi,Very Similar
+SB375,HB1068,"González, Jessica",Identical
+SB376,HB1325,"Garcia, Josey",Identical
+SB379,SB381,Miles,Duplicate
+SB381,SB379,Miles,Duplicate
+SB396,HB1025,Shaheen,Identical
+SB404,HB1194,Anchía,Identical
+SB409,HB545,Moody,Similar
+SB416,HB370,Leach,Identical
+SB417,HB673,Moody,Identical
+SB428,HB395,Leach,Identical
+SB429,HB1457,Martinez,Identical
+SB431,HB429,Leo Wilson,Identical
+SB458,HB117,Olcott,Very Similar
+SB458,HB1210,Kerwin,Similar
+SB463,HB668,Moody,Identical
+SB465,HB973,Simmons,Identical
+SB465,HB1050,Simmons,Identical
+SB487,HB1391,"Ochoa, Jr.",Very Similar
+SB518,HB1506,Canales,Identical
+SCR2,HCR19,Shaheen,Identical
+SJR6,HJR21,Bucy,Identical
+SJR6,HJR70,Simmons,Identical
+SJR6,HJR73,Bernal,Very Similar
+SJR8,HJR27,Johnson,Identical
+SJR10,HJR25,Johnson,Identical
+SJR14,HJR38,Patterson,Identical
+SJR15,HJR37,Walle,Identical

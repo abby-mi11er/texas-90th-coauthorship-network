@@ -1,0 +1,76 @@
+A. Raw bill pages re-read with lxml
+  House filed list: 1515 bills listed, page says 1515
+  Senate filed list: 512 bills listed, page says 512
+  bills numbered below HB 101 / SB 31 (should be none): []
+  names on bill pages not in the author index: []
+  ties rebuilt: 980; in ties.csv: 980; only in rebuild: 0; only in ties.csv: 0
+  ties by type: {'Joint authors': 584, 'Companion bills: Identical': 132, 'Companion bills: Very Similar': 69, 'Duplicate bills': 45, 'Companion bills: Similar': 150}
+  members.csv rows: 181; filing counts that disagree: []
+  members.csv name/party rows that disagree with the members workbook: 0
+B. Comparison with the Legislative Council FTP bill files
+  FTP files: 2027; live bills without an FTP file: [] (0)
+  FTP files for bills not on today's live lists: []
+  author lists that differ (live vs FTP): 0 []
+  coauthor lists that differ: 0 []
+  companion lists that differ: 133
+  of those, FTP companions missing from (or labelled differently on) the live page: 1 [('SB106', ('HB', '675', 'Very Similar'))]
+  so the live page only ADDS companions to the FTP file in all 132 of 133 cases (these FTP files were last written between 10 Nov 2026 and 15 Dec 2026)
+    SB106 -> HB675 (Very Similar) in SB106's FTP file of 14 Nov 2026: dropped later (HB675's own FTP file of 08 Dec 2026 and both live pages omit it)
+    HB101: live [('HB', '1247', 'Duplicate'), ('HB', '855', 'Duplicate'), ('SB', '109', 'Very Similar'), ('SB', '31', 'Identical')] | FTP [('HB', '855', 'Duplicate'), ('SB', '31', 'Identical')] (FTP updated 11/10/2026 2:00:06 AM)
+    HB102: live [('HB', '1173', 'Duplicate'), ('SB', '109', 'Similar'), ('SB', '229', 'Similar'), ('SB', '31', 'Similar')] | FTP [] (FTP updated 11/10/2026 2:00:06 AM)
+    HB110: live [('HB', '1051', 'Duplicate'), ('HB', '132', 'Duplicate'), ('HB', '856', 'Duplicate'), ('HB', '972', 'Duplicate'), ('SB', '295', 'Very Similar')] | FTP [('HB', '132', 'Duplicate'), ('HB', '856', 'Duplicate'), ('HB', '972', 'Duplicate')] (FTP updated 11/10/2026 2:00:06 AM)
+    HB113: live [('SB', '313', 'Identical')] | FTP [] (FTP updated 11/10/2026 2:00:06 AM)
+    HB117: live [('SB', '458', 'Very Similar')] | FTP [] (FTP updated 11/10/2026 2:00:07 AM)
+    HB132: live [('HB', '1051', 'Duplicate'), ('HB', '110', 'Duplicate'), ('HB', '856', 'Duplicate'), ('HB', '972', 'Duplicate'), ('SB', '295', 'Very Similar')] | FTP [('HB', '110', 'Duplicate'), ('HB', '856', 'Duplicate'), ('HB', '972', 'Duplicate')] (FTP updated 11/10/2026 2:00:07 AM)
+    HB141: live [('HB', '1109', 'Duplicate'), ('SB', '109', 'Similar'), ('SB', '229', 'Similar'), ('SB', '31', 'Similar')] | FTP [] (FTP updated 11/10/2026 2:00:07 AM)
+    HB159: live [('SB', '363', 'Identical')] | FTP [] (FTP updated 11/10/2026 2:00:08 AM)
+    HB162: live [('SB', '79', 'Identical')] | FTP [] (FTP updated 11/10/2026 2:00:08 AM)
+    HB167: live [('HB', '408', 'Duplicate'), ('HB', '681', 'Duplicate'), ('SB', '293', 'Similar')] | FTP [('HB', '408', 'Duplicate'), ('HB', '681', 'Duplicate')] (FTP updated 11/10/2026 2:00:08 AM)
+    HB173: live [('SB', '327', 'Similar')] | FTP [] (FTP updated 11/11/2026 2:00:15 AM)
+    HB174: live [('SB', '110', 'Very Similar')] | FTP [] (FTP updated 11/10/2026 2:00:08 AM)
+    HB189: live [('SB', '263', 'Similar')] | FTP [] (FTP updated 11/18/2026 2:00:07 AM)
+    HB241: live [('SB', '274', 'Similar')] | FTP [] (FTP updated 11/19/2026 2:00:11 AM)
+    HB246: live [('SB', '295', 'Very Similar')] | FTP [] (FTP updated 11/10/2026 2:00:10 AM)
+C. Network measures recomputed with networkx
+  v01 House  same-bill=T big=T dup=T companions=none: OK
+  v02 House  same-bill=T big=F dup=T companions=none: OK
+  v03 House  same-bill=T big=T dup=F companions=none: OK
+  v04 House  same-bill=T big=F dup=F companions=none: OK
+  v05 House  same-bill=F big=T dup=T companions=none: OK
+  v06 Senate same-bill=T big=T dup=T companions=none: OK
+  v07 Senate same-bill=T big=F dup=T companions=none: OK
+  v08 Senate same-bill=T big=T dup=F companions=none: OK
+  v09 Senate same-bill=T big=F dup=F companions=none: OK
+  v10 Senate same-bill=F big=T dup=T companions=none: OK
+  v11 Both   same-bill=T big=T dup=T companions=none: OK
+  v12 Both   same-bill=T big=T dup=T companions=identical: OK
+  v13 Both   same-bill=T big=T dup=T companions=identical_very_similar: OK
+  v14 Both   same-bill=T big=T dup=T companions=all: OK
+  v15 Both   same-bill=T big=F dup=T companions=none: OK
+  v16 Both   same-bill=T big=F dup=T companions=identical: OK
+  v17 Both   same-bill=T big=F dup=T companions=identical_very_similar: OK
+  v18 Both   same-bill=T big=F dup=T companions=all: OK
+  v19 Both   same-bill=T big=T dup=F companions=none: OK
+  v20 Both   same-bill=T big=T dup=F companions=identical: OK
+  v21 Both   same-bill=T big=T dup=F companions=identical_very_similar: OK
+  v22 Both   same-bill=T big=T dup=F companions=all: OK
+  v23 Both   same-bill=T big=F dup=F companions=none: OK
+  v24 Both   same-bill=T big=F dup=F companions=identical: OK
+  v25 Both   same-bill=T big=F dup=F companions=identical_very_similar: OK
+  v26 Both   same-bill=T big=F dup=F companions=all: OK
+  v27 Both   same-bill=F big=T dup=T companions=none: OK
+  v28 Both   same-bill=F big=T dup=T companions=identical: OK
+  v29 Both   same-bill=F big=T dup=T companions=identical_very_similar: OK
+  v30 Both   same-bill=F big=T dup=T companions=all: OK
+  v31 Both   same-bill=F big=T dup=F companions=identical: OK
+  v32 Both   same-bill=F big=T dup=F companions=identical_very_similar: OK
+  v33 Both   same-bill=F big=T dup=F companions=all: OK
+D. Planted errors (each must be caught)
+  dropped one tie: caught
+  changed a member code: caught
+  changed a companion relation: caught
+  raised one member's degree: caught
+  changed a betweenness score by 1%: caught
+  changed assortativity by 0.001: caught
+
+RESULT: all checks passed

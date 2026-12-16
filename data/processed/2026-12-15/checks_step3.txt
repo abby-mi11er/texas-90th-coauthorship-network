@@ -1,0 +1,11 @@
+author index entries: 179
+seats in members workbook: 181; with a member code: 179
+author-index codes not in the members workbook: [(('Senate', 'Goodwin'), 'A1465')]
+companion bill pairs: 214; listed on only one of the two bills: 0 []
+companion pairs with conflicting relations: []
+companion bills not on today's filed lists: []
+companion pairs skipped because one member filed both bills: 7
+ties by type: {'Joint authors': 584, 'Companion bills: Identical': 132, 'Duplicate bills': 45, 'Companion bills: Very Similar': 69, 'Companion bills: Similar': 150}
+members in ties but not in the members workbook: []
+network members: House 149, Senate 29
+members who filed at least one bill: 142; filers not in workbook: []
