@@ -7,11 +7,11 @@
 #   data/raw/<date>/ftp_xml/     the FTP bill-history file for each bill (cross-check only;
 #                                refreshed overnight, so it lacks bills filed today)
 #
-# Run from the project folder:  bash scripts/01_download.sh
+# Run from the project folder:  bash scripts/01_download.sh  [label]   (label defaults to today's date)
 # Raw files are never edited afterwards.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-DATE=$(date +%F)
+DATE=${1:-$(date +%F)}   # optional label, e.g. 2026-12-16-pm for a second run the same day
 RAW="data/raw/$DATE"
 mkdir -p "$RAW/lists" "$RAW/tlo_pages" "$RAW/ftp_xml"
 UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"

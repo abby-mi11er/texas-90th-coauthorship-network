@@ -2,6 +2,9 @@
 
 **Interactive page:** https://abby-mi11er.github.io/texas-90th-coauthorship-network/
 
+**Promise map:** https://abby-mi11er.github.io/texas-90th-coauthorship-network/promise-map/  
+Each campaign promise by policy area, its legislative, executive and agency options, and the filed bills that fully address, partly address or work against it (every filing as of Dec. 16, 2026 read in full), each linked to Texas Legislature Online. Built by `build_promise_implementation_tree.py` from the promise outline workbook.
+
 Which Texas House members and senators are filing bills together for the 90th Legislature (the
 regular session opens Jan. 12, 2027), whether those partnerships cross party lines, and who is
 behind the bills that align with Gov.-elect Gina Hinojosa's campaign promises.
