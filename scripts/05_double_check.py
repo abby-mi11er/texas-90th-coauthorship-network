@@ -248,9 +248,11 @@ if diff_auth or diff_co:
 
 # ============ E. promise scores, read again with pandas ===========================
 say("E. Promise-alignment scores re-read with pandas")
-BOOK = os.path.join(PROJECT, "data", "inputs", "What's in a Good Bill? - by topic (16 Dec 2026).xlsx")
+BOOK = os.path.join(PROJECT, "data", "inputs", "What's in a Good Bill? - by topic (16 Dec 2026, all elements).xlsx")
 pdf = pd.read_excel(BOOK, sheet_name="Percent by policy area", header=2)
 pdf = pdf[pdf["Bill"].notna()]
+_area_cols = [c for c in pdf.columns if re.match(r"^T\d+ ", str(c))]
+pdf = pdf[pdf[_area_cols].notna().any(axis=1)]          # rows with no percent at all were not read (no text posted)
 pdf["key"] = pdf["Bill"].str.replace(" ", "", regex=False)
 my_match = set(pdf.loc[pdf["Best %"].fillna(0) > 0, "key"])
 my_against = {k: v for k, v in zip(pdf["key"], pdf["Moves against (elements scored -1)"]) if isinstance(v, str) and v.strip()}
@@ -271,16 +273,16 @@ say(f"  bills whose promise match / best % / moves-against disagree with bill_pr
 if bad:
     fail("promise scores")
 unscored = [b for b in all_bills if b not in set(pdf["key"])]
-say(f"  filed bills not in the scoring (filed after it): {len(unscored)} {unscored}")
+say(f"  filed bills not scored (no bill text posted yet): {len(unscored)} {unscored}")
 if any(bp[b]["scored"] == "Yes" for b in unscored):
     fail("unscored bills marked as scored")
-TRACKER = os.path.join(PROJECT, "data", "inputs", "Priority Bills - updated (15 Dec 2026, promise alignment).xlsx")
+TRACKER = os.path.join(PROJECT, "data", "inputs", "Priority Bills - updated (16 Dec 2026, all elements).xlsx")
 tdf = pd.read_excel(TRACKER, sheet_name="All Bills", header=2)
 tdf = tdf[tdf["Bill"].notna()]
 tbest = {b.replace(" ", ""): int(v) for b, v in zip(tdf["Bill"], tdf["Best % (0-100, see 'Promise % by policy area' tab)"].fillna(0))}
 disagree = [b for b in best_of if tbest.get(b) != best_of[b]]
 say(f"  Priority Bills tracker vs scoring workbook: {len(tbest)} bills in tracker; Best % disagrees for {len(disagree)} {disagree[:10]}")
-if disagree or set(tbest) != set(best_of):
+if disagree or set(tbest) != set(best_of) | set(unscored):
     fail("tracker and scoring workbook disagree")
 ttag = {b.replace(" ", ""): (t if isinstance(t, str) else "").strip() for b, t in zip(tdf["Bill"], tdf["Tag "])}
 badtag = [b for b in all_bills if ttag.get(b, "") != bp[b]["tracker_tag"]]

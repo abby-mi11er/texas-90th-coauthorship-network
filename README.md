@@ -9,16 +9,16 @@ Which Texas House members and senators are filing bills together for the 90th Le
 regular session opens Jan. 12, 2027), whether those partnerships cross party lines, and who is
 behind the bills that align with Gov.-elect Gina Hinojosa's campaign promises.
 
-Data: every bill and resolution filed as of **Dec. 16, 2026, 9:09 a.m. CT** (2,030 filings:
-1,518 House, 512 Senate), from Texas Legislature Online.
+Data: every bill and resolution filed as of **Dec. 16, 2026, 1:27 p.m. CT** (2,040 filings:
+1,526 House, 514 Senate), from Texas Legislature Online.
 
 ## What the filings show so far
 - 22% of the pairs of legislators who file together are a Democrat and a Republican. If the same
   number of partnerships were formed at random among these members, about 50% would be.
 - In the Senate, all 76 Democrat-Republican pairs come only from three bills with 10 or more
   authors: SB 293, SB 294 and SB 338.
-- 315 filed bills were scored as advancing at least one of Hinojosa's campaign promises.
-  Democrats lead 226 of them and Republicans 89; 12 have a co-author or companion-bill author from
+- 542 filed bills were scored as advancing at least one of Hinojosa's campaign promises.
+  Democrats lead 418 of them and Republicans 124; 16 have a co-author or companion-bill author from
   the other party.
 
 These are filings before the session opens. Coauthors usually sign on after it opens, so the
@@ -40,14 +40,15 @@ filings, betweenness, eigenvector centrality, k-cores, connected groups, Louvain
 and two tests against chance (a CUG test and a QAP test, 1,000 random draws each).
 
 ## Campaign-promise scores: how they were made
-Every bill filed through Dec. 15, 2026 was read in full and scored against a codebook of 45
-specific elements drawn from Hinojosa's published campaign statements on ginafortexas.com
+Every bill filed through Dec. 16, 2026 whose text was posted (2,038 of 2,040) was read in full and scored
+against a codebook of 76 specific elements drawn from Hinojosa's published campaign statements on ginafortexas.com
 (2 = does what the promise asks, 1 = a partial step, 0 = not addressed, -1 = moves against it).
-A bill "aligns" when it scores above 0% in at least one policy area. Five areas (groceries,
-housing, health care, state parks, agenda framing) are not scored yet. **The coding was done with
-AI assistance (Anthropic's Claude); a sample was coded a second time, independently, by separate
-AI coders (95% agreement before disagreements were resolved). An independent human second coding
-has not been done yet.** Bills filed after Dec. 15 (20 so far) are not scored.
+A bill "aligns" when it scores above 0% in at least one policy area. Every policy area is scored except
+agenda framing (a theme, not a single policy). **The coding was done with AI assistance (Anthropic's Claude).
+For the first 45 elements a sample was coded a second time, independently, by separate AI coders (95%
+agreement before disagreements were resolved); the other 31, added on Dec. 16, were reviewed against the
+codebook's written rules, with every quoted passage checked against the bill text. An independent human
+second coding has not been done yet.** SB 528 and SB 529 had no text posted on Dec. 16 and are not scored.
 
 On the page, every promise is shown in Hinojosa's exact words from ginafortexas.com, and where a bill
 works against a promise the page quotes the bill's own words; no codebook codes are shown. (The

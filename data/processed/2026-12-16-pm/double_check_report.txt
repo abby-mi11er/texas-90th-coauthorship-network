@@ -1,0 +1,121 @@
+A. Raw bill pages re-read with lxml
+  House filed list: 1526 bills listed, page says 1526
+  Senate filed list: 514 bills listed, page says 514
+  bills numbered below HB 101 / SB 31 (should be none): []
+  names on bill pages not in the author index: []
+  ties rebuilt: 981; in ties.csv: 981; only in rebuild: 0; only in ties.csv: 0
+  ties by type: {'Joint authors': 584, 'Companion bills: Identical': 133, 'Companion bills: Very Similar': 69, 'Duplicate bills': 45, 'Companion bills: Similar': 150}
+  members.csv rows: 181; filing counts that disagree: []
+  members.csv name/party rows that disagree with the members workbook: 0
+B. Comparison with the Legislative Council FTP bill files
+  FTP files: 2038; live bills without an FTP file: ['HB1513', 'HB1514'] (2)
+  FTP files for bills not on today's live lists: []
+  author lists that differ (live vs FTP): 0 []
+  coauthor lists that differ: 0 []
+  companion lists that differ: 134
+  of those, FTP companions missing from (or labelled differently on) the live page: 1 [('SB106', ('HB', '675', 'Very Similar'))]
+  so the live page only ADDS companions to the FTP file in all 133 of 134 cases (these FTP files were last written between 10 Nov 2026 and 15 Dec 2026)
+    SB106 -> HB675 (Very Similar) in SB106's FTP file of 14 Nov 2026: dropped later (HB675's own FTP file of 08 Dec 2026 and both live pages omit it)
+    HB101: live [('HB', '1247', 'Duplicate'), ('HB', '855', 'Duplicate'), ('SB', '109', 'Very Similar'), ('SB', '31', 'Identical')] | FTP [('HB', '855', 'Duplicate'), ('SB', '31', 'Identical')] (FTP updated 11/10/2026 2:00:06 AM)
+    HB102: live [('HB', '1173', 'Duplicate'), ('SB', '109', 'Similar'), ('SB', '229', 'Similar'), ('SB', '31', 'Similar')] | FTP [] (FTP updated 11/10/2026 2:00:06 AM)
+    HB110: live [('HB', '1051', 'Duplicate'), ('HB', '132', 'Duplicate'), ('HB', '856', 'Duplicate'), ('HB', '972', 'Duplicate'), ('SB', '295', 'Very Similar')] | FTP [('HB', '132', 'Duplicate'), ('HB', '856', 'Duplicate'), ('HB', '972', 'Duplicate')] (FTP updated 11/10/2026 2:00:06 AM)
+    HB113: live [('SB', '313', 'Identical')] | FTP [] (FTP updated 11/10/2026 2:00:06 AM)
+    HB117: live [('SB', '458', 'Very Similar')] | FTP [] (FTP updated 11/10/2026 2:00:07 AM)
+    HB132: live [('HB', '1051', 'Duplicate'), ('HB', '110', 'Duplicate'), ('HB', '856', 'Duplicate'), ('HB', '972', 'Duplicate'), ('SB', '295', 'Very Similar')] | FTP [('HB', '110', 'Duplicate'), ('HB', '856', 'Duplicate'), ('HB', '972', 'Duplicate')] (FTP updated 11/10/2026 2:00:07 AM)
+    HB141: live [('HB', '1109', 'Duplicate'), ('SB', '109', 'Similar'), ('SB', '229', 'Similar'), ('SB', '31', 'Similar')] | FTP [] (FTP updated 11/10/2026 2:00:07 AM)
+    HB159: live [('SB', '363', 'Identical')] | FTP [] (FTP updated 11/10/2026 2:00:08 AM)
+    HB162: live [('SB', '79', 'Identical')] | FTP [] (FTP updated 11/10/2026 2:00:08 AM)
+    HB167: live [('HB', '408', 'Duplicate'), ('HB', '681', 'Duplicate'), ('SB', '293', 'Similar')] | FTP [('HB', '408', 'Duplicate'), ('HB', '681', 'Duplicate')] (FTP updated 11/10/2026 2:00:08 AM)
+    HB173: live [('SB', '327', 'Similar')] | FTP [] (FTP updated 11/11/2026 2:00:15 AM)
+    HB174: live [('SB', '110', 'Very Similar')] | FTP [] (FTP updated 11/10/2026 2:00:08 AM)
+    HB189: live [('SB', '263', 'Similar')] | FTP [] (FTP updated 11/18/2026 2:00:07 AM)
+    HB241: live [('SB', '274', 'Similar')] | FTP [] (FTP updated 11/19/2026 2:00:11 AM)
+    HB246: live [('SB', '295', 'Very Similar')] | FTP [] (FTP updated 11/10/2026 2:00:10 AM)
+E. Promise-alignment scores re-read with pandas
+  scored bills in workbook: 2038; promise-matching: 542; moving against: 41
+  bills whose promise match / best % / moves-against disagree with bill_promise.csv: 0 []
+  filed bills not scored (no bill text posted yet): 2 ['SB528', 'SB529']
+  Priority Bills tracker vs scoring workbook: 2040 bills in tracker; Best % disagrees for 0 []
+  tracker topic tags that disagree with bill_promise.csv: 0 []
+  bills whose promises served disagree with the Promise x bill tab: 0 []
+  promise quotes that differ from her exact words in the codebook: 0 []
+  bills whose moves-against quotes differ from the recorded evidence: 0 []
+C. Network measures recomputed with networkx
+  v01 House  promise-only=F same-bill=T big=T dup=T companions=none: OK
+  v02 House  promise-only=F same-bill=T big=F dup=T companions=none: OK
+  v03 House  promise-only=F same-bill=T big=T dup=F companions=none: OK
+  v04 House  promise-only=F same-bill=T big=F dup=F companions=none: OK
+  v05 House  promise-only=F same-bill=F big=T dup=T companions=none: OK
+  v06 Senate promise-only=F same-bill=T big=T dup=T companions=none: OK
+  v07 Senate promise-only=F same-bill=T big=F dup=T companions=none: OK
+  v08 Senate promise-only=F same-bill=T big=T dup=F companions=none: OK
+  v09 Senate promise-only=F same-bill=T big=F dup=F companions=none: OK
+  v10 Senate promise-only=F same-bill=F big=T dup=T companions=none: OK
+  v11 Both   promise-only=F same-bill=T big=T dup=T companions=none: OK
+  v12 Both   promise-only=F same-bill=T big=T dup=T companions=identical: OK
+  v13 Both   promise-only=F same-bill=T big=T dup=T companions=identical_very_similar: OK
+  v14 Both   promise-only=F same-bill=T big=T dup=T companions=all: OK
+  v15 Both   promise-only=F same-bill=T big=F dup=T companions=none: OK
+  v16 Both   promise-only=F same-bill=T big=F dup=T companions=identical: OK
+  v17 Both   promise-only=F same-bill=T big=F dup=T companions=identical_very_similar: OK
+  v18 Both   promise-only=F same-bill=T big=F dup=T companions=all: OK
+  v19 Both   promise-only=F same-bill=T big=T dup=F companions=none: OK
+  v20 Both   promise-only=F same-bill=T big=T dup=F companions=identical: OK
+  v21 Both   promise-only=F same-bill=T big=T dup=F companions=identical_very_similar: OK
+  v22 Both   promise-only=F same-bill=T big=T dup=F companions=all: OK
+  v23 Both   promise-only=F same-bill=T big=F dup=F companions=none: OK
+  v24 Both   promise-only=F same-bill=T big=F dup=F companions=identical: OK
+  v25 Both   promise-only=F same-bill=T big=F dup=F companions=identical_very_similar: OK
+  v26 Both   promise-only=F same-bill=T big=F dup=F companions=all: OK
+  v27 Both   promise-only=F same-bill=F big=T dup=T companions=none: OK
+  v28 Both   promise-only=F same-bill=F big=T dup=T companions=identical: OK
+  v29 Both   promise-only=F same-bill=F big=T dup=T companions=identical_very_similar: OK
+  v30 Both   promise-only=F same-bill=F big=T dup=T companions=all: OK
+  v31 Both   promise-only=F same-bill=F big=T dup=F companions=identical: OK
+  v32 Both   promise-only=F same-bill=F big=T dup=F companions=identical_very_similar: OK
+  v33 Both   promise-only=F same-bill=F big=T dup=F companions=all: OK
+  v34 House  promise-only=T same-bill=T big=T dup=T companions=none: OK
+  v35 House  promise-only=T same-bill=T big=F dup=T companions=none: OK
+  v36 House  promise-only=T same-bill=T big=T dup=F companions=none: OK
+  v37 House  promise-only=T same-bill=T big=F dup=F companions=none: OK
+  v38 House  promise-only=T same-bill=F big=T dup=T companions=none: OK
+  v39 Senate promise-only=T same-bill=T big=T dup=T companions=none: OK
+  v40 Senate promise-only=T same-bill=T big=F dup=T companions=none: OK
+  v41 Senate promise-only=T same-bill=T big=T dup=F companions=none: OK
+  v42 Senate promise-only=T same-bill=T big=F dup=F companions=none: OK
+  v43 Senate promise-only=T same-bill=F big=T dup=T companions=none: OK
+  v44 Both   promise-only=T same-bill=T big=T dup=T companions=none: OK
+  v45 Both   promise-only=T same-bill=T big=T dup=T companions=identical: OK
+  v46 Both   promise-only=T same-bill=T big=T dup=T companions=identical_very_similar: OK
+  v47 Both   promise-only=T same-bill=T big=T dup=T companions=all: OK
+  v48 Both   promise-only=T same-bill=T big=F dup=T companions=none: OK
+  v49 Both   promise-only=T same-bill=T big=F dup=T companions=identical: OK
+  v50 Both   promise-only=T same-bill=T big=F dup=T companions=identical_very_similar: OK
+  v51 Both   promise-only=T same-bill=T big=F dup=T companions=all: OK
+  v52 Both   promise-only=T same-bill=T big=T dup=F companions=none: OK
+  v53 Both   promise-only=T same-bill=T big=T dup=F companions=identical: OK
+  v54 Both   promise-only=T same-bill=T big=T dup=F companions=identical_very_similar: OK
+  v55 Both   promise-only=T same-bill=T big=T dup=F companions=all: OK
+  v56 Both   promise-only=T same-bill=T big=F dup=F companions=none: OK
+  v57 Both   promise-only=T same-bill=T big=F dup=F companions=identical: OK
+  v58 Both   promise-only=T same-bill=T big=F dup=F companions=identical_very_similar: OK
+  v59 Both   promise-only=T same-bill=T big=F dup=F companions=all: OK
+  v60 Both   promise-only=T same-bill=F big=T dup=T companions=none: OK
+  v61 Both   promise-only=T same-bill=F big=T dup=T companions=identical: OK
+  v62 Both   promise-only=T same-bill=F big=T dup=T companions=identical_very_similar: OK
+  v63 Both   promise-only=T same-bill=F big=T dup=T companions=all: OK
+  v64 Both   promise-only=T same-bill=F big=T dup=F companions=identical: OK
+  v65 Both   promise-only=T same-bill=F big=T dup=F companions=identical_very_similar: OK
+  v66 Both   promise-only=T same-bill=F big=T dup=F companions=all: OK
+D. Planted errors (each must be caught)
+  dropped one tie: caught
+  changed a member code: caught
+  changed a companion relation: caught
+  raised one member's degree: caught
+  changed a betweenness score by 1%: caught
+  changed assortativity by 0.001: caught
+  counted ties from a bill that does not match a promise: caught
+  marked a promise-matching bill as not matching: caught
+  changed one bill's best % by 1 point: caught
+
+RESULT: all checks passed

@@ -248,8 +248,9 @@ function Loaded({ data }: { data: NetworkData }) {
               <h2 className="text-2xl font-semibold tracking-tight">Bills that align with Hinojosa&apos;s campaign promises</h2>
               <p className="max-w-4xl text-sm text-muted-foreground">
                 The {fmtInt(data.meta.promiseCounts.matching)} filed bills that were scored as advancing at least one of her campaign promises, highest score first, with
-                who is on each bill and whether support crosses party lines. Scored: {fmtInt(data.meta.promiseCounts.scored)} bills filed by Dec. 15, 2026;
-                {" "}{fmtInt(data.meta.promiseCounts.notScored)} filed since are not scored yet.
+                who is on each bill and whether support crosses party lines. Scored: {fmtInt(data.meta.promiseCounts.scored)} filings
+                {data.meta.promiseCounts.notScored > 0 ? <>; {fmtInt(data.meta.promiseCounts.notScored)} not scored yet because no bill text was posted</> : null}.
+                {" "}For every promise and its options, see the <a className="underline" href="promise-map/">promise map</a>.
               </p>
               <details className="max-w-4xl rounded-lg bg-muted/40 p-3 text-sm">
                 <summary className="cursor-pointer font-medium">How these scores were made</summary>
@@ -257,8 +258,8 @@ function Loaded({ data }: { data: NetworkData }) {
               </details>
               <PromiseBills data={data} byCode={byCode} onSelect={onSelect} />
               <SourceNote
-                note={<>Scores were coded with AI assistance and checked by a second, independent AI coding of a sample; a human second coding has not been done yet.</>}
-                source={<>&ldquo;What&apos;s in a Good Bill?&rdquo; scoring workbook (Dec. 15, 2026), built from Hinojosa&apos;s campaign statements on ginafortexas.com; Texas Legislature Online bill pages and filed-bill lists, downloaded {data.meta.asOf}.</>}
+                note={<>Scores were coded with AI assistance; the first 45 elements were checked by a second, independent AI coding of a sample and the 31 added on Dec. 16 against the codebook&apos;s written rules, with every quote checked against the bill text. A human second coding has not been done yet.</>}
+                source={<>&ldquo;What&apos;s in a Good Bill?&rdquo; scoring workbook (Dec. 16, 2026), built from Hinojosa&apos;s campaign statements on ginafortexas.com; Texas Legislature Online bill pages and filed-bill lists, downloaded {data.meta.asOf}.</>}
               />
             </section>
 
@@ -266,7 +267,7 @@ function Loaded({ data }: { data: NetworkData }) {
               <h2 className="text-2xl font-semibold tracking-tight">Bills that move against her campaign promises</h2>
               <p className="text-sm text-muted-foreground">The {fmtInt(data.meta.promiseCounts.movingAgainst)} bills that score −1 on at least one promise element.</p>
               <AgainstBills data={data} byCode={byCode} onSelect={onSelect} />
-              <SourceNote source={<>&ldquo;What&apos;s in a Good Bill?&rdquo; scoring workbook (Dec. 15, 2026); Texas Legislature Online bill pages and filed-bill lists, downloaded {data.meta.asOf}.</>} />
+              <SourceNote source={<>&ldquo;What&apos;s in a Good Bill?&rdquo; scoring workbook (Dec. 16, 2026); Texas Legislature Online bill pages and filed-bill lists, downloaded {data.meta.asOf}.</>} />
             </section>
 
             <section className="space-y-3">

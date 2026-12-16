@@ -165,15 +165,16 @@ data = {
             {"seat": "Senate District 16", "name": "Nathan Johnson", "why": "elected attorney general; Texas Legislature Online does not list him as a 90th member"},
         ],
         "bigBillThreshold": 10,
-        "promiseSource": ("Every bill filed through Dec. 15, 2026 was read in full and scored against a codebook of 45 specific "
-                          "elements drawn from Gov.-elect Gina Hinojosa's published campaign statements on ginafortexas.com "
+        "promiseSource": ("Every bill filed through Dec. 16, 2026 whose text was posted was read in full and scored against a codebook of "
+                          "76 specific elements drawn from Gov.-elect Gina Hinojosa's published campaign statements on ginafortexas.com "
                           "(2 = does what the promise asks, 1 = a partial step, 0 = not addressed, -1 = moves against it). "
                           "A bill's score in a policy area is the share of that area's available points it earns; a bill "
-                          "'aligns' when it scores above 0% in at least one area. Five areas (groceries, housing, health care, "
-                          "state parks and agenda framing) are not scored yet. The coding was done with AI assistance "
-                          "(Anthropic's Claude), and a sample was coded a second time, independently, by separate AI coders "
-                          "(95% agreement before disagreements were resolved); an independent human second coding has not "
-                          "been done yet. Source: the \"What's in a Good Bill?\" scoring workbook (Dec. 15, 2026)."),
+                          "'aligns' when it scores above 0% in at least one area. Every policy area is scored except agenda framing, "
+                          "which is a theme rather than a single policy. The coding was done with AI assistance (Anthropic's Claude). "
+                          "For the first 45 elements a sample was coded a second time, independently, by separate AI coders (95% "
+                          "agreement before disagreements were resolved); the other 31, added on Dec. 16, were reviewed against the "
+                          "codebook's written rules, with every quoted passage checked against the bill text. An independent human "
+                          "second coding has not been done yet. Source: the \"What's in a Good Bill?\" scoring workbook (Dec. 16, 2026)."),
         "promiseCounts": {"scored": sum(r["scored"] == "Yes" for r in promise.values()),
                           "notScored": sum(r["scored"] != "Yes" for r in promise.values()),
                           "matching": len(matching),

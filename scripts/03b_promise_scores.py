@@ -1,7 +1,7 @@
 """
 Step 3b: attach the promise-alignment scores to every bill.
 
-Source: "What's in a Good Bill? - by topic (16 Dec 2026).xlsx" (copied into data/inputs; the
+Source: "What's in a Good Bill? - by topic (16 Dec 2026, all elements).xlsx" (copied into data/inputs; the
 original is on Edith in Gina For Texas/Hinojosa and Abbott records). Two tabs are used:
   "Percent by policy area"  one row per bill: 0-100% for each of the 14 scored policy areas,
                             Best policy area, Best %, and the elements the bill moves against
@@ -10,9 +10,9 @@ original is on Edith in Gina For Texas/Hinojosa and Abbott records). Two tabs ar
 A bill "aligns with Hinojosa's campaign promises" when its Best % is above 0 in some area.
 Promises are written in her exact words (not the codebook's summaries), and the elements a bill
 moves against are given in the bill's own words (the evidence recorded for that score).
-Also read: "Priority Bills - updated (15 Dec 2026, promise alignment).xlsx", tab "All Bills"
+Also read: "Priority Bills - updated (16 Dec 2026, all elements).xlsx", tab "All Bills"
 (the campaign's bill tracker): each bill's topic tag and its earlier versions (2017-2025). The scoring covered
-the 2,010 bills filed by 15 Dec 2026; bills filed later are marked "not scored yet".
+every filing as of 16 Dec 2026 with text posted (all 76 elements); a filing with no text posted is marked "not scored yet".
 
 Inputs:  data/processed/<date>/bills.csv (step 2), the workbook above
 Output:  data/processed/<date>/bill_promise.csv   one row per filed bill
@@ -26,8 +26,8 @@ import openpyxl
 PROJECT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATE = sys.argv[1]
 PROC = os.path.join(PROJECT, "data", "processed", DATE)
-BOOK = os.path.join(PROJECT, "data", "inputs", "What's in a Good Bill? - by topic (16 Dec 2026).xlsx")
-TRACKER = os.path.join(PROJECT, "data", "inputs", "Priority Bills - updated (15 Dec 2026, promise alignment).xlsx")
+BOOK = os.path.join(PROJECT, "data", "inputs", "What's in a Good Bill? - by topic (16 Dec 2026, all elements).xlsx")
+TRACKER = os.path.join(PROJECT, "data", "inputs", "Priority Bills - updated (16 Dec 2026, all elements).xlsx")
 
 wb = openpyxl.load_workbook(BOOK, read_only=True, data_only=True)
 
@@ -41,6 +41,8 @@ for r in rows[3:]:
     if not r[0]:
         continue
     bill = r[0].replace(" ", "")
+    if all(r[col[h]] is None for h in area_cols):   # not read: no bill text posted yet
+        continue
     areas = {}
     for h in area_cols:
         v = r[col[h]] or 0
@@ -117,7 +119,7 @@ for b in bills:
     pr = promises.get(b["bill"], {})
     out.append({
         "bill": b["bill"],
-        "scored": "Yes" if s else "No (filed after the scoring)",
+        "scored": "Yes" if s else "No (no bill text posted yet)",
         "matches_promise": "Yes" if s and s["best_pct"] > 0 else "No",
         "best_area": s["best_area"] if s else "",
         "best_pct": s["best_pct"] if s else "",
