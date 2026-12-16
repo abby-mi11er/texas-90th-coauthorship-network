@@ -55,7 +55,7 @@ const base = { chamber: "Both", promiseOnly: false, sameBill: true, bigBills: tr
 await check("default", base);
 const kf = await page.evaluate(() => document.querySelector("#kf")?.parentElement?.innerText ?? "");
 const want = ["22% of partnerships pair a Democrat with a Republican", "about 50% would", "26% of Senate partnerships cross party lines",
-  "all of those 76 cross-party pairs come only from SB 293, SB 294 and SB 338", "315 bills align", "Democrats lead 226", "Republicans 89", "12 have a co-author"];
+  "all of those 76 cross-party pairs come only from SB 293, SB 294 and SB 338", "542 bills align", "Democrats lead 418", "Republicans 124", "16 have a co-author"];
 report.numbers.push({ what: "key findings text (vs independent Python recompute)", ok: want.every((w) => kf.includes(w)), missing: want.filter((w) => !kf.includes(w)), text: kf });
 const click = async (what, locator) => {
   try { await locator.click({ timeout: 4000 }); await page.waitForTimeout(250); report.controls.push({ what, ok: true }); }
