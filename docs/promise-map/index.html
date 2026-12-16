@@ -63,6 +63,11 @@ main{padding:14px 20px 30px;overflow-x:auto}
 .more{font-size:11.5px;color:var(--blue);margin-top:4px}
 .area .more{color:#bfdbfe}
 .caret{float:right;margin-left:8px;font-size:12px}
+.tb .t{display:block}
+.tb{all:unset;display:block;cursor:pointer;box-sizing:border-box;width:100%}
+.tb:focus-visible{outline:3px solid #f59e0b;outline-offset:2px;border-radius:4px}
+.tb.more{display:inline-block;width:auto;font-size:11.5px;color:var(--blue);margin-top:4px;text-decoration:underline}
+.area .tb.more{color:#bfdbfe}
 .hit{box-shadow:0 0 0 3px #facc15}
 .cur{box-shadow:0 0 0 4px #f59e0b}
 footer{padding:4px 20px 36px;color:var(--muted);font-size:12.5px;max-width:1150px}
@@ -139,20 +144,20 @@ function content(n) {
   const d = n.d, car = n.children.length ? `<span class="caret" aria-hidden="true">${n.open ? '▾' : '▸'}</span>` : '';
   if (n.type === 'area') {
     const bl = d.promises.flatMap(p => p.bills), c = counts(bl), nb = new Set(bl.map(b => b.bill)).size;
-    return `${car}<div class="t">${esc(d.name)}</div><div class="m">${d.promises.length} promise${d.promises.length > 1 ? 's' : ''} · ${nb} filed bill${nb === 1 ? '' : 's'}</div>`;
+    return `<button class="tb" type="button" aria-expanded="${n.open}">${car}<span class="t">${esc(d.name)}</span></button><div class="m">${d.promises.length} promise${d.promises.length > 1 ? 's' : ''} · ${nb} filed bill${nb === 1 ? '' : 's'}</div>`;
   }
   if (n.type === 'promise') {
-    return `${car}<div class="t">${esc(d.promise)}</div><div class="m${d.bills.length ? '' : ' none'}">${esc(d.status)}</div>` +
+    return `<button class="tb" type="button" aria-expanded="${n.open}">${car}<span class="t">${esc(d.promise)}</span></button><div class="m${d.bills.length ? '' : ' none'}">${esc(d.status)}</div>` +
       (n.open ? `<div class="x">${d.words ? `<b>Her words:</b> ${esc(d.words)}<br>` : ''}${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.source)} ↗</a>` : esc(d.source)}${d.notes ? `<br><b>Notes:</b> ${esc(d.notes)}` : ''}</div>`
-              : `<div class="more">Click for her words and the three options</div>`);
+              : `<div class="more" aria-hidden="true">Click for her words and the three options</div>`);
   }
   if (n.type === 'leg' || n.type === 'exe' || n.type === 'age') {
-    let s = `${car}<div class="k">${d.kind}</div><div class="t">${d.text ? esc(d.text) : '<span class="fill">To fill in</span>'}</div>`;
+    let s = `<div class="k">${d.kind}</div><div class="t">${d.text ? esc(d.text) : '<span class="fill">To fill in</span>'}</div>`;
     if (n.type === 'leg') {
       if (!d.n) s += `<div class="m none">No filed bill yet</div>`;
       else { const c = counts(n.children.map(b => b.d)); const parts = [];
         if (c.Full) parts.push(`${c.Full} fully`); if (c.Partial) parts.push(`${c.Partial} partly`); if (c['Works against it']) parts.push(`${c['Works against it']} against`);
-        s += `<div class="m">${d.n} filed bill${d.n === 1 ? '' : 's'}: ${parts.join(', ')}</div>` + (n.open ? '' : `<div class="more">Click to list them</div>`); }
+        s += `<div class="m">${d.n} filed bill${d.n === 1 ? '' : 's'}: ${parts.join(', ')}</div><button class="tb more" type="button" aria-expanded="${n.open}">${n.open ? 'Hide the bills' : `List the ${d.n === 1 ? 'bill' : d.n + ' bills'}`}</button>`; }
     }
     return s;
   }
@@ -160,7 +165,7 @@ function content(n) {
   return `<div class="id"><a href="${esc(d.url)}" target="_blank" rel="noopener" title="Open ${esc(d.bill)} on Texas Legislature Online">${esc(d.bill)} ↗</a><span class="tag ${h[0]}">${h[1]}</span></div>` +
     `<div class="m">${esc(d.author)} (${esc((d.party || '?')[0])})</div><div class="c${n.detail ? '' : ' clamp'}">${esc(d.caption)}</div>` +
     (n.detail ? `<div class="x"><b>The section behind this rating:</b> ${esc(d.quote)}<br><b>Latest action:</b> ${esc(d.last)}<br><a href="${esc(d.url)}" target="_blank" rel="noopener">Open ${esc(d.bill)} on Texas Legislature Online ↗</a></div>`
-              : `<div class="more">Click for the section behind this rating</div>`);
+              : '') + `<button class="tb more" type="button" aria-expanded="${n.detail}">${n.detail ? 'Hide the section behind this rating' : 'Show the section behind this rating'}</button>`;
 }
 function cls(n) {
   if (n.type === 'bill') return 'node bill ' + HOW[n.d.how][0];
@@ -176,17 +181,15 @@ function label(n) {
 function create(n) {
   const el = document.createElement('div');
   el.className = cls(n);
-  const clickable = n.children.length || n.type === 'bill' || n.type === 'promise';
-  if (clickable) { el.tabIndex = 0; el.setAttribute('role', 'button'); el.setAttribute('aria-label', label(n)); }
-  el.addEventListener('click', e => { if (e.target.closest('a')) return; toggle(n); });
-  el.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target === el) { e.preventDefault(); toggle(n); } });
+  el.addEventListener('click', e => { if (e.target.closest('a')) return; toggle(n, !!e.target.closest('button')); });
   tree.appendChild(el); n.el = el;
 }
-function toggle(n) {
+function toggle(n, fromButton) {
   const before = n.el.getBoundingClientRect().top;
   if (n.type === 'bill') n.detail = !n.detail; else if (n.children.length) n.open = !n.open; else return;
   n.dirty = true; layout();
   window.scrollBy(0, n.el.getBoundingClientRect().top - before);
+  if (fromButton) { const b = n.el.querySelector('button.tb'); if (b) b.focus({preventScroll: true}); }
 }
 let COLS = [];
 function cols() {
@@ -205,8 +208,7 @@ function layout() {
     if (!n.el) create(n);
     n.el.style.display = '';
     n.el.style.width = COLS[n.depth - 1].w + 'px';
-    if (n.dirty) { n.el.innerHTML = content(n); n.el.className = cls(n) + (n.hit ? ' hit' : '') + (n.cur ? ' cur' : '');
-      if (n.children.length || n.type === 'bill' || n.type === 'promise') n.el.setAttribute('aria-expanded', String(n.type === 'bill' ? n.detail : n.open)); n.dirty = false; }
+    if (n.dirty) { n.el.innerHTML = content(n); n.el.className = cls(n) + (n.hit ? ' hit' : '') + (n.cur ? ' cur' : ''); n.dirty = false; }
   });
   vis.forEach(n => n.h = n.el.offsetHeight);
   (function sub(n) { const kids = (n === root || n.open) ? n.children : []; let s = 0;
@@ -234,7 +236,7 @@ areaSel.addEventListener('change', () => {
   clearSearch(); const a = root.children[+areaSel.value];
   setAll(n => { n.open = n.type === 'area'; }); a.open = true; a.dirty = true;
   a.children.forEach(p => { p.open = true; p.dirty = true; }); layout();
-  a.el.scrollIntoView({behavior: 'smooth', block: 'start'}); a.el.focus({preventScroll: true});
+  a.el.scrollIntoView({behavior: 'smooth', block: 'start'}); a.el.querySelector('button.tb').focus({preventScroll: true});
 });
 document.getElementById('openP').addEventListener('click', () => { clearSearch(); areaSel.value = ''; setAll(n => { n.open = n.type === 'area'; }); layout(); });
 document.getElementById('openAll').addEventListener('click', () => { clearSearch(); areaSel.value = ''; setAll(n => { n.open = n.type === 'area' || n.type === 'promise' || (n.type === 'leg' && n.children.length > 0); }); layout(); });
