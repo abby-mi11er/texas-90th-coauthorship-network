@@ -121,7 +121,8 @@ function Loaded({ data }: { data: NetworkData }) {
             Which Texas House members and senators are filing bills together for the session that opens in January, whether they work across party
             lines, and who is behind the {fmtInt(data.meta.promiseCounts.matching)} bills that align with Gov.-elect Gina Hinojosa&apos;s campaign promises.
             Based on all {fmtInt(data.meta.billsFiled.House + data.meta.billsFiled.Senate)} bills and resolutions filed so far ({fmtInt(data.meta.billsFiled.House)} House,{" "}
-            {fmtInt(data.meta.billsFiled.Senate)} Senate).
+            {fmtInt(data.meta.billsFiled.Senate)} Senate).{" "}
+            <a className="font-medium underline underline-offset-2" href="promise-map/">See each promise and the bills for it in the promise map</a>.
           </p>
           <KeyFindings data={data} byCode={byCode} />
           <div className="mt-5"><HowToRead /></div>
