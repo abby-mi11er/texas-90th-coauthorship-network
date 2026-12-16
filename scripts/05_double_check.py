@@ -248,7 +248,7 @@ if diff_auth or diff_co:
 
 # ============ E. promise scores, read again with pandas ===========================
 say("E. Promise-alignment scores re-read with pandas")
-BOOK = os.path.join(PROJECT, "data", "inputs", "What's in a Good Bill? - by topic (15 Dec 2026).xlsx")
+BOOK = os.path.join(PROJECT, "data", "inputs", "What's in a Good Bill? - by topic (16 Dec 2026).xlsx")
 pdf = pd.read_excel(BOOK, sheet_name="Percent by policy area", header=2)
 pdf = pdf[pdf["Bill"].notna()]
 pdf["key"] = pdf["Bill"].str.replace(" ", "", regex=False)
@@ -289,15 +289,36 @@ if badtag:
     fail("tracker tags")
 pxb = pd.read_excel(BOOK, sheet_name="Promise x bill", header=2)
 pxb = pxb[pxb["Bill"].notna()]
+# promises: her exact words from the Promises / Website promises tabs; "P28" (the six-point
+# data-center plan) is the priority whose element the bill matched (P28a-P28f)
+ptab = pd.read_excel(BOOK, sheet_name="Promises", header=2)
+wtab = pd.read_excel(BOOK, sheet_name="Website promises", header=2)
+exact_of = {**dict(zip(ptab["Promise"], ptab["Exact words"])), **dict(zip(wtab["W#"], wtab["Exact words"]))}
+p28_of = {e: p for p, els in zip(ptab["Promise"], ptab["Elements"]) if str(p).startswith("P28") and len(str(p)) == 4
+          for e in re.findall(r"T\d+\.\d+", str(els))}
 want_for = defaultdict(set)
+want_against = defaultdict(set)
+quote_of = {}
 for _, r in pxb.iterrows():
-    if r["Score"] > 0:
-        want_for[r["Bill"].replace(" ", "")].add(r["Promise"])
-got_for = {b: {x.split(":")[0] for x in bp[b]["promises_for"].split(" | ") if x} for b in all_bills}
-badp = [b for b in all_bills if want_for.get(b, set()) != got_for[b]]
-say(f"  bills whose list of promises served disagrees with the Promise x bill tab: {len(badp)} {badp[:10]}")
-if badp:
-    fail("promises served")
+    code = p28_of[r["Element"]] if r["Promise"] == "P28" else r["Promise"]
+    (want_for if r["Score"] > 0 else want_against)[r["Bill"].replace(" ", "")].add(code)
+    quote_of[(r["Bill"].replace(" ", ""), r["Element"])] = re.sub(r"^T\d+\.\d+\s*\(-?\d\)\s*", "", r["Evidence"])
+
+
+def listed(text):
+    return {x.split(":")[0]: x.split(": ", 1)[1] for x in text.split(" | ") if x}
+
+
+badp = [b for b in all_bills if set(listed(bp[b]["promises_for"])) != want_for.get(b, set())
+        or set(listed(bp[b]["promises_against"])) != (want_against.get(b, set()) - want_for.get(b, set()))]
+badq = [b for b in all_bills for c, t in {**listed(bp[b]["promises_for"]), **listed(bp[b]["promises_against"])}.items() if t != exact_of[c]]
+say(f"  bills whose promises served disagree with the Promise x bill tab: {len(badp)} {badp[:10]}")
+say(f"  promise quotes that differ from her exact words in the codebook: {len(badq)} {badq[:10]}")
+mq = [b for b in all_bills if bp[b]["moves_against"] and
+      bp[b]["moves_against_quotes"] != " | ".join(quote_of[(b, e)] for e in re.findall(r"T\d+\.\d+", bp[b]["moves_against"]))]
+say(f"  bills whose moves-against quotes differ from the recorded evidence: {len(mq)} {mq[:10]}")
+if badp or badq or mq:
+    fail("promises served / quotes")
 
 
 def tie_matches(t_bill1, t_bill2):

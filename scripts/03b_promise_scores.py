@@ -1,13 +1,15 @@
 """
 Step 3b: attach the promise-alignment scores to every bill.
 
-Source: "What's in a Good Bill? - by topic (15 Dec 2026).xlsx" (copied into data/inputs; the
+Source: "What's in a Good Bill? - by topic (16 Dec 2026).xlsx" (copied into data/inputs; the
 original is on Edith in Gina For Texas/Hinojosa and Abbott records). Two tabs are used:
   "Percent by policy area"  one row per bill: 0-100% for each of the 14 scored policy areas,
                             Best policy area, Best %, and the elements the bill moves against
   "Promise x bill"          one row per (bill, element, promise) with a non-zero score, the
                             promise in plain words and the quoted evidence
 A bill "aligns with Hinojosa's campaign promises" when its Best % is above 0 in some area.
+Promises are written in her exact words (not the codebook's summaries), and the elements a bill
+moves against are given in the bill's own words (the evidence recorded for that score).
 Also read: "Priority Bills - updated (15 Dec 2026, promise alignment).xlsx", tab "All Bills"
 (the campaign's bill tracker): each bill's topic tag and its earlier versions (2017-2025). The scoring covered
 the 2,010 bills filed by 15 Dec 2026; bills filed later are marked "not scored yet".
@@ -24,7 +26,7 @@ import openpyxl
 PROJECT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATE = sys.argv[1]
 PROC = os.path.join(PROJECT, "data", "processed", DATE)
-BOOK = os.path.join(PROJECT, "data", "inputs", "What's in a Good Bill? - by topic (15 Dec 2026).xlsx")
+BOOK = os.path.join(PROJECT, "data", "inputs", "What's in a Good Bill? - by topic (16 Dec 2026).xlsx")
 TRACKER = os.path.join(PROJECT, "data", "inputs", "Priority Bills - updated (15 Dec 2026, promise alignment).xlsx")
 
 wb = openpyxl.load_workbook(BOOK, read_only=True, data_only=True)
@@ -51,19 +53,41 @@ for r in rows[3:]:
         "moves_against": r[col["Moves against (elements scored -1)"]] or "",
     }
 
+# --- Hinojosa's exact words for every promise (Promises and Website promises tabs). The scoring
+# writes "P28" for her six-point data-center plan; the Promises tab splits it into P28a-P28f by
+# element, so a P28 score is quoted as the priority whose element the bill matched.
+def tab(name):
+    rows = list(wb[name].iter_rows(values_only=True))
+    hi = next(i for i, r in enumerate(rows[:8]) if r and sum(1 for x in r if isinstance(x, str)) >= 3)
+    return [dict(zip(rows[hi], r)) for r in rows[hi + 1:] if r and r[0]]
+
+
+EXACT, P28_BY_ELEMENT = {}, {}
+for r in tab("Promises"):
+    EXACT[r["Promise"]] = r["Exact words"]
+    if re.fullmatch(r"P28[a-f]", str(r["Promise"])):
+        for e in re.findall(r"T\d+\.\d+", r["Elements"] or ""):
+            P28_BY_ELEMENT[e] = r["Promise"]
+for r in tab("Website promises"):
+    EXACT[r["W#"]] = r["Exact words"]
+
 # --- Promise x bill: header is the third row
 px = list(wb["Promise x bill"].iter_rows(values_only=True))
 ph = px[2]
 pc = {h: k for k, h in enumerate(ph)}
-promises = defaultdict(dict)   # bill -> promise -> (plain words, best score)
+promises = defaultdict(dict)   # bill -> promise code -> (her exact words, best score)
+evidence = {}                  # (bill, element) -> the bill's own words behind the score
 for r in px[3:]:
     if not r[0] or not r[pc["Bill"]]:
         continue
     bill = r[pc["Bill"]].replace(" ", "")
-    p, words, score = r[pc["Promise"]], r[pc["Promise in plain words"]], r[pc["Score"]]
+    p, element, score = r[pc["Promise"]], r[pc["Element"]], r[pc["Score"]]
+    evidence[(bill, element)] = (score, re.sub(r"^T\d+\.\d+\s*\(-?\d\)\s*", "", r[pc["Evidence"]]))
+    if p == "P28":
+        p = P28_BY_ELEMENT[element]          # fails loudly if an element has no P28 priority
     old = promises[bill].get(p)
     if old is None or score > old[1]:
-        promises[bill][p] = (words, score)
+        promises[bill][p] = (EXACT[p], score)
 
 # --- Priority Bills tracker, tab All Bills: header is the third row
 tw = openpyxl.load_workbook(TRACKER, read_only=True, data_only=True)
@@ -80,6 +104,13 @@ for r in tr[3:]:
     }
 
 bills = list(csv.DictReader(open(os.path.join(PROC, "bills.csv"), encoding="utf-8")))
+
+
+def order(item):
+    m = re.match(r"([PW])(\d+)([a-f]?)", item[0])
+    return (m.group(1), int(m.group(2)), m.group(3))
+
+
 out = []
 for b in bills:
     s = pct.get(b["bill"])
@@ -91,9 +122,11 @@ for b in bills:
         "best_area": s["best_area"] if s else "",
         "best_pct": s["best_pct"] if s else "",
         "areas_json": json.dumps(s["areas"]) if s else "{}",
-        "promises_for": " | ".join(f"{p}: {w}" for p, (w, sc) in sorted(pr.items(), key=lambda x: int(re.sub(r"\D", "", x[0]) or 0)) if sc > 0),
-        "promises_against": " | ".join(f"{p}: {w}" for p, (w, sc) in sorted(pr.items(), key=lambda x: int(re.sub(r"\D", "", x[0]) or 0)) if sc < 0),
+        "promises_for": " | ".join(f"{p}: {w}" for p, (w, sc) in sorted(pr.items(), key=order) if sc > 0),
+        "promises_against": " | ".join(f"{p}: {w}" for p, (w, sc) in sorted(pr.items(), key=order) if sc < 0),
         "moves_against": s["moves_against"] if s else "",
+        # the bill's own words behind each element it moves against (no codebook codes)
+        "moves_against_quotes": " | ".join(evidence[(b["bill"], e)][1] for e in re.findall(r"T\d+\.\d+", s["moves_against"] if s else "")),
         "tracker_tag": tracker.get(b["bill"], {}).get("tag", ""),
         "earlier_versions": tracker.get(b["bill"], {}).get("earlier", ""),
     })

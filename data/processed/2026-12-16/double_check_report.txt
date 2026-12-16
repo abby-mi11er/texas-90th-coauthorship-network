@@ -37,7 +37,9 @@ E. Promise-alignment scores re-read with pandas
   filed bills not in the scoring (filed after it): 20 ['HB1493', 'HB1494', 'HB1495', 'HB1496', 'HB1497', 'HB1498', 'HB1499', 'HB1501', 'HB1502', 'HB1503', 'HB1504', 'HB1506', 'HB1507', 'HJR89', 'SB522', 'SB523', 'SB524', 'SB525', 'SB526', 'SB527']
   Priority Bills tracker vs scoring workbook: 2010 bills in tracker; Best % disagrees for 0 []
   tracker topic tags that disagree with bill_promise.csv: 0 []
-  bills whose list of promises served disagrees with the Promise x bill tab: 0 []
+  bills whose promises served disagree with the Promise x bill tab: 0 []
+  promise quotes that differ from her exact words in the codebook: 0 []
+  bills whose moves-against quotes differ from the recorded evidence: 0 []
 C. Network measures recomputed with networkx
   v01 House  promise-only=F same-bill=T big=T dup=T companions=none: OK
   v02 House  promise-only=F same-bill=T big=F dup=T companions=none: OK

@@ -85,7 +85,7 @@ export function PromiseBills({ data, byCode, onSelect }: Props) {
               <th className="px-3 py-2 font-medium">Bill</th>
               <th className="px-3 py-2 font-medium">Lead author</th>
               <th className="px-3 py-2 text-right font-medium">Best %</th>
-              <th className="px-3 py-2 font-medium">Promises it serves</th>
+              <th className="px-3 py-2 font-medium">Her promises it serves, in her words</th>
               <th className="px-3 py-2 font-medium">Who else is on it (joint authors, companion and duplicate bills)</th>
             </tr>
           </thead>
@@ -112,7 +112,7 @@ export function PromiseBills({ data, byCode, onSelect }: Props) {
                 <td className="px-3 py-2 text-xs">
                   {(() => {
                     // plain words only (the P#/W# codes are internal labels); first three, the rest on request
-                    const words = [...new Set(b.promisesFor.map((p) => p.replace(/^[PW]\d+:\s*/, "")))];
+                    const words = [...new Set(b.promisesFor.map((p) => p.replace(/^[PW]\d+[a-f]?:\s*/, "")))];
                     return (
                       <>
                         <ul className="list-disc space-y-0.5 pl-4">{words.slice(0, 3).map((w) => <li key={w}>{w}</li>)}</ul>
@@ -125,7 +125,12 @@ export function PromiseBills({ data, byCode, onSelect }: Props) {
                       </>
                     );
                   })()}
-                  {b.movesAgainst && <div className="mt-1 text-muted-foreground">Also moves against: {b.movesAgainst}</div>}
+                  {b.movesAgainst && (
+                    <div className="mt-1 text-muted-foreground">
+                      Also works against one of her promises. The bill says:{" "}
+                      {b.movesAgainst.split(" | ").map((q, i) => <span key={i} className="block">{q}</span>)}
+                    </div>
+                  )}
                 </td>
                 <td className="px-3 py-2 text-xs">
                   {others.length === 0 && companions.length === 0 ? (
@@ -169,8 +174,8 @@ export function AgainstBills({ data, byCode, onSelect }: Props) {
           <tr>
             <th className="px-3 py-2 font-medium">Bill</th>
             <th className="px-3 py-2 font-medium">Lead author</th>
-            <th className="px-3 py-2 font-medium">Promise elements it moves against</th>
-            <th className="px-3 py-2 font-medium">Promises affected</th>
+            <th className="px-3 py-2 font-medium">What the bill says</th>
+            <th className="px-3 py-2 font-medium">Her promises it works against, in her words</th>
           </tr>
         </thead>
         <tbody>
@@ -181,8 +186,8 @@ export function AgainstBills({ data, byCode, onSelect }: Props) {
                 <div className="max-w-[280px] text-xs text-muted-foreground">{b.caption}</div>
               </td>
               <td className="px-3 py-2"><Who m={byCode.get(b.authorCodes[0])} onSelect={onSelect} /></td>
-              <td className="px-3 py-2 text-xs">{b.movesAgainst}</td>
-              <td className="px-3 py-2 text-xs"><ul className="list-disc space-y-0.5 pl-4">{[...new Set(b.promisesAgainst.map((p) => p.replace(/^[PW]\d+:\s*/, "")))].map((p) => <li key={p}>{p}</li>)}</ul></td>
+              <td className="px-3 py-2 text-xs">{b.movesAgainst?.split(" | ").map((q, i) => <span key={i} className="mb-1 block">{q}</span>)}</td>
+              <td className="px-3 py-2 text-xs"><ul className="list-disc space-y-0.5 pl-4">{[...new Set(b.promisesAgainst.map((p) => p.replace(/^[PW]\d+[a-f]?:\s*/, "")))].map((p) => <li key={p}>{p}</li>)}</ul></td>
             </tr>
           ))}
         </tbody>

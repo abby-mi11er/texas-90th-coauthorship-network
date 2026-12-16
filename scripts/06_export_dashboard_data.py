@@ -204,7 +204,7 @@ data = {
         "areas": json.loads(promise[b]["areas_json"]),
         "promisesFor": [x for x in promise[b]["promises_for"].split(" | ") if x],
         "promisesAgainst": [x for x in promise[b]["promises_against"].split(" | ") if x],
-        "movesAgainst": promise[b]["moves_against"] or None,
+        "movesAgainst": promise[b]["moves_against_quotes"] or None,
         "trackerTag": promise[b]["tracker_tag"] or None,
         "earlierVersions": promise[b]["earlier_versions"] or None,
     } for b in bills_in_ties},

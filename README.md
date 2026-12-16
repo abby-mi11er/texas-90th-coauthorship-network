@@ -46,6 +46,11 @@ AI assistance (Anthropic's Claude); a sample was coded a second time, independen
 AI coders (95% agreement before disagreements were resolved). An independent human second coding
 has not been done yet.** Bills filed after Dec. 15 (20 so far) are not scored.
 
+On the page, every promise is shown in Hinojosa's exact words from ginafortexas.com, and where a bill
+works against a promise the page quotes the bill's own words; no codebook codes are shown. (The
+codebook used is the Dec. 16 version, which corrects the quotes for two of her six data-center
+priorities to the wording of her July 2026 release.)
+
 ## Checks
 - An independent script re-reads every downloaded bill page with different code and rebuilds all
   981 ties; compares every bill's authors and coauthors with the Texas Legislative Council's FTP
