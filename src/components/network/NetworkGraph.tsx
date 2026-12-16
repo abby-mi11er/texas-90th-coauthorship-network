@@ -46,7 +46,13 @@ export function NetworkGraph({ members, measures, pairs, layout, showLoose, both
     if (!ref.current) return;
     const c = echarts.init(ref.current, undefined, { renderer: "canvas" });
     chart.current = c;
-    const ro = new ResizeObserver(() => c.resize());
+    // skip redraws while the container has no size (e.g. printing, a hidden tab, page capture);
+    // ECharts' view setup fails on a zero-size box
+    const ro = new ResizeObserver(() => {
+      const el = ref.current;
+      if (!el || el.clientWidth === 0 || el.clientHeight === 0) return;
+      c.resize();
+    });
     ro.observe(ref.current);
     return () => {
       ro.disconnect();
